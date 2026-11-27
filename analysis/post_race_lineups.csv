@@ -1,0 +1,1331 @@
+lineup,cost,exp_ratio,actual_ratio,actual_rank
+Liam Lawson + Andrea Kimi Antonelli + Arvid Lindblad,4,4.85475,3.0,5
+Liam Lawson + Oliver Bearman + Andrea Kimi Antonelli,4,4.8242875,3.0,5
+Oliver Bearman + Andrea Kimi Antonelli + Arvid Lindblad,4,4.6647125,3.0,5
+Liam Lawson + Franco Colapinto + Andrea Kimi Antonelli,4,4.548525,5.0,1
+Franco Colapinto + Andrea Kimi Antonelli + Arvid Lindblad,4,4.38895,5.0,1
+Oliver Bearman + Franco Colapinto + Andrea Kimi Antonelli,4,4.3584875,5.0,1
+Liam Lawson + Andrea Kimi Antonelli + Gabriel Bortoleto,5,3.64779,2.4,13
+Andrea Kimi Antonelli + Gabriel Bortoleto + Arvid Lindblad,5,3.5201300000000004,2.4,13
+Oliver Bearman + Andrea Kimi Antonelli + Gabriel Bortoleto,5,3.4957600000000006,2.4,13
+Liam Lawson + Andrea Kimi Antonelli + Isack Hadjar,8,3.2893125,1.5,30
+Franco Colapinto + Andrea Kimi Antonelli + Gabriel Bortoleto,5,3.27515,4.0,4
+Andrea Kimi Antonelli + Isack Hadjar + Arvid Lindblad,8,3.209525,1.5,30
+Oliver Bearman + Andrea Kimi Antonelli + Isack Hadjar,8,3.19429375,1.5,30
+Franco Colapinto + Andrea Kimi Antonelli + Isack Hadjar,8,3.0564125,2.5,11
+Andrea Kimi Antonelli + Gabriel Bortoleto + Isack Hadjar,9,2.7217944444444444,1.3333333333333333,45
+Liam Lawson + Oliver Bearman + Arvid Lindblad,3,2.48835,0.0,1166
+Valtteri Bottas + Liam Lawson + Andrea Kimi Antonelli,8,2.15375,1.5,30
+Liam Lawson + Franco Colapinto + Arvid Lindblad,3,2.1206666666666663,2.6666666666666665,8
+Liam Lawson + Oliver Bearman + Franco Colapinto,3,2.08005,2.6666666666666665,8
+Valtteri Bottas + Andrea Kimi Antonelli + Arvid Lindblad,8,2.0739625,1.5,30
+Liam Lawson + Isack Hadjar + Arvid Lindblad,7,2.0689142857142855,0.0,1166
+Valtteri Bottas + Oliver Bearman + Andrea Kimi Antonelli,8,2.05873125,1.5,30
+Liam Lawson + Oliver Bearman + Isack Hadjar,7,2.051507142857143,0.0,1166
+Oliver Bearman + Isack Hadjar + Arvid Lindblad,7,1.9603214285714285,0.0,1166
+Valtteri Bottas + Andrea Kimi Antonelli + Isack Hadjar,12,1.9572666666666667,1.0,78
+Valtteri Bottas + Franco Colapinto + Andrea Kimi Antonelli,8,1.92085,2.5,11
+Nico Hülkenberg + Liam Lawson + Andrea Kimi Antonelli,10,1.9154400000000003,1.2,56
+Liam Lawson + Franco Colapinto + Isack Hadjar,7,1.8939285714285714,1.1428571428571428,64
+Oliver Bearman + Franco Colapinto + Arvid Lindblad,3,1.8672833333333332,2.6666666666666665,8
+Nico Hülkenberg + Andrea Kimi Antonelli + Arvid Lindblad,10,1.8516099999999998,1.2,56
+Nico Hülkenberg + Oliver Bearman + Andrea Kimi Antonelli,10,1.839425,1.2,56
+Nico Hülkenberg + Andrea Kimi Antonelli + Isack Hadjar,14,1.815114285714286,0.8571428571428571,117
+Franco Colapinto + Isack Hadjar + Arvid Lindblad,7,1.8027428571428572,1.1428571428571428,64
+Oliver Bearman + Franco Colapinto + Isack Hadjar,7,1.7853357142857145,1.1428571428571428,64
+Nico Hülkenberg + Franco Colapinto + Andrea Kimi Antonelli,10,1.72912,2.0,17
+Valtteri Bottas + Andrea Kimi Antonelli + Gabriel Bortoleto,9,1.7124055555555555,1.3333333333333333,45
+Liam Lawson + Gabriel Bortoleto + Isack Hadjar,8,1.66279375,0.0,1166
+Liam Lawson + Gabriel Bortoleto + Arvid Lindblad,4,1.6017125,0.0,1166
+Gabriel Bortoleto + Isack Hadjar + Arvid Lindblad,8,1.58300625,0.0,1166
+Nico Hülkenberg + Andrea Kimi Antonelli + Gabriel Bortoleto,11,1.5760045454545455,1.0909090909090908,72
+Liam Lawson + Oliver Bearman + Gabriel Bortoleto,4,1.57125,0.0,1166
+Oliver Bearman + Gabriel Bortoleto + Isack Hadjar,8,1.567775,0.0,1166
+Sergio Pérez + Andrea Kimi Antonelli + Isack Hadjar,15,1.5626666666666669,0.8,131
+Sergio Pérez + Liam Lawson + Andrea Kimi Antonelli,11,1.5620727272727273,1.0909090909090908,72
+Oscar Piastri + Andrea Kimi Antonelli + Isack Hadjar,20,1.5213599999999998,1.35,43
+Oscar Piastri + Liam Lawson + Andrea Kimi Antonelli,16,1.510625,1.6875,23
+Sergio Pérez + Andrea Kimi Antonelli + Arvid Lindblad,11,1.5040454545454547,1.0909090909090908,72
+Sergio Pérez + Oliver Bearman + Andrea Kimi Antonelli,11,1.492968181818182,1.0909090909090908,72
+Oscar Piastri + Andrea Kimi Antonelli + Arvid Lindblad,16,1.47073125,1.6875,23
+Oscar Piastri + Oliver Bearman + Andrea Kimi Antonelli,16,1.463115625,1.6875,23
+Franco Colapinto + Gabriel Bortoleto + Isack Hadjar,8,1.42989375,1.0,78
+Oliver Bearman + Gabriel Bortoleto + Arvid Lindblad,4,1.411675,0.0,1166
+Oscar Piastri + Franco Colapinto + Andrea Kimi Antonelli,16,1.394175,2.1875,16
+Sergio Pérez + Franco Colapinto + Andrea Kimi Antonelli,11,1.3926909090909092,1.8181818181818181,22
+Oscar Piastri + Andrea Kimi Antonelli + Gabriel Bortoleto,17,1.3148029411764706,1.588235294117647,26
+Pierre Gasly + Andrea Kimi Antonelli + Isack Hadjar,19,1.3070868421052633,1.1578947368421053,61
+Liam Lawson + Franco Colapinto + Gabriel Bortoleto,4,1.2954875,2.0,17
+Alexander Albon + Andrea Kimi Antonelli + Isack Hadjar,19,1.2889184210526317,0.631578947368421,218
+Sergio Pérez + Andrea Kimi Antonelli + Gabriel Bortoleto,12,1.2803708333333335,1.0,78
+Carlos Sainz + Andrea Kimi Antonelli + Isack Hadjar,20,1.27549,0.8,131
+Lance Stroll + Andrea Kimi Antonelli + Isack Hadjar,19,1.2432657894736843,0.631578947368421,218
+Pierre Gasly + Liam Lawson + Andrea Kimi Antonelli,15,1.2384966666666668,1.4666666666666666,37
+Alexander Albon + Liam Lawson + Andrea Kimi Antonelli,15,1.2154833333333332,0.8,131
+Carlos Sainz + Liam Lawson + Andrea Kimi Antonelli,16,1.2032875,1.0,78
+Pierre Gasly + Andrea Kimi Antonelli + Arvid Lindblad,15,1.1959433333333334,1.4666666666666666,37
+Pierre Gasly + Oliver Bearman + Andrea Kimi Antonelli,15,1.18782,1.4666666666666666,37
+Alexander Albon + Andrea Kimi Antonelli + Arvid Lindblad,15,1.17293,0.8,131
+Nico Hülkenberg + Valtteri Bottas + Andrea Kimi Antonelli,14,1.1662214285714285,0.8571428571428571,117
+Alexander Albon + Oliver Bearman + Andrea Kimi Antonelli,15,1.1648066666666665,0.8,131
+Carlos Sainz + Andrea Kimi Antonelli + Arvid Lindblad,16,1.16339375,1.0,78
+Lance Stroll + Liam Lawson + Andrea Kimi Antonelli,15,1.1576566666666666,0.8,131
+Carlos Sainz + Oliver Bearman + Andrea Kimi Antonelli,16,1.155778125,1.0,78
+Franco Colapinto + Gabriel Bortoleto + Arvid Lindblad,4,1.1359125,2.0,17
+Valtteri Bottas + Liam Lawson + Isack Hadjar,11,1.117581818181818,0.0,1166
+Lance Stroll + Andrea Kimi Antonelli + Arvid Lindblad,15,1.1151033333333333,0.8,131
+Pierre Gasly + Franco Colapinto + Andrea Kimi Antonelli,15,1.1142833333333333,2.0,17
+Lance Stroll + Oliver Bearman + Andrea Kimi Antonelli,15,1.1069799999999999,0.8,131
+Oliver Bearman + Franco Colapinto + Gabriel Bortoleto,4,1.10545,2.0,17
+Nico Hülkenberg + Liam Lawson + Isack Hadjar,13,1.093676923076923,0.0,1166
+Alexander Albon + Franco Colapinto + Andrea Kimi Antonelli,15,1.09127,1.3333333333333333,45
+Carlos Sainz + Franco Colapinto + Andrea Kimi Antonelli,16,1.0868375,1.5,30
+Valtteri Bottas + Oscar Piastri + Andrea Kimi Antonelli,20,1.067135,1.35,43
+Valtteri Bottas + Isack Hadjar + Arvid Lindblad,11,1.0595545454545454,0.0,1166
+Nico Hülkenberg + Oscar Piastri + Andrea Kimi Antonelli,22,1.0575954545454547,1.2272727272727273,53
+Valtteri Bottas + Oliver Bearman + Isack Hadjar,11,1.0484772727272726,0.0,1166
+Pierre Gasly + Andrea Kimi Antonelli + Gabriel Bortoleto,16,1.04744375,1.375,41
+Nico Hülkenberg + Isack Hadjar + Arvid Lindblad,13,1.044576923076923,0.0,1166
+Nico Hülkenberg + Oliver Bearman + Isack Hadjar,13,1.0352038461538462,0.0,1166
+Lance Stroll + Franco Colapinto + Andrea Kimi Antonelli,15,1.0334433333333335,1.3333333333333333,45
+Alexander Albon + Andrea Kimi Antonelli + Gabriel Bortoleto,16,1.02586875,0.75,162
+Carlos Sainz + Andrea Kimi Antonelli + Gabriel Bortoleto,17,1.0255441176470588,0.9411764705882353,99
+Oscar Piastri + Liam Lawson + Isack Hadjar,19,1.012284210526316,0.7894736842105263,148
+Oscar Piastri + Isack Hadjar + Arvid Lindblad,19,0.9786894736842104,0.7894736842105263,148
+Oscar Piastri + Oliver Bearman + Isack Hadjar,19,0.9722763157894737,0.7894736842105263,148
+Lance Stroll + Andrea Kimi Antonelli + Gabriel Bortoleto,16,0.97165625,0.75,162
+Nico Hülkenberg + Sergio Pérez + Andrea Kimi Antonelli,17,0.9576411764705881,0.7058823529411765,185
+Sergio Pérez + Valtteri Bottas + Andrea Kimi Antonelli,15,0.9570333333333334,0.8,131
+Nico Hülkenberg + Franco Colapinto + Isack Hadjar,13,0.9503538461538461,0.6153846153846154,225
+Valtteri Bottas + Franco Colapinto + Isack Hadjar,11,0.9482,0.7272727272727273,172
+Sergio Pérez + Oscar Piastri + Andrea Kimi Antonelli,23,0.925891304347826,1.173913043478261,60
+Oscar Piastri + Franco Colapinto + Isack Hadjar,19,0.914221052631579,1.2105263157894737,54
+Fernando Alonso + Andrea Kimi Antonelli + Isack Hadjar,27,0.9056018518518518,0.4444444444444444,391
+Nico Hülkenberg + Gabriel Bortoleto + Isack Hadjar,14,0.885675,0.0,1166
+Sergio Pérez + Liam Lawson + Isack Hadjar,14,0.8747285714285714,0.0,1166
+Valtteri Bottas + Gabriel Bortoleto + Isack Hadjar,12,0.8729208333333333,0.0,1166
+Oscar Piastri + Gabriel Bortoleto + Isack Hadjar,20,0.8707524999999999,0.75,162
+Lando Norris + Andrea Kimi Antonelli + Isack Hadjar,37,0.8583297297297299,0.8108108108108109,129
+Nico Hülkenberg + Pierre Gasly + Andrea Kimi Antonelli,21,0.8416452380952382,1.0476190476190477,76
+Pierre Gasly + Oscar Piastri + Andrea Kimi Antonelli,27,0.8403759259259259,1.3703703703703705,42
+Carlos Sainz + Oscar Piastri + Andrea Kimi Antonelli,28,0.834475,1.1071428571428572,70
+Nico Hülkenberg + Carlos Sainz + Andrea Kimi Antonelli,22,0.8340772727272728,0.7272727272727273,172
+Sergio Pérez + Isack Hadjar + Arvid Lindblad,14,0.8291357142857141,0.0,1166
+Valtteri Bottas + Pierre Gasly + Andrea Kimi Antonelli,19,0.8289552631578947,1.1578947368421053,61
+Alexander Albon + Oscar Piastri + Andrea Kimi Antonelli,27,0.8275907407407407,1.0,78
+Nico Hülkenberg + Alexander Albon + Andrea Kimi Antonelli,21,0.8252071428571428,0.5714285714285714,253
+Oscar Piastri + Liam Lawson + Arvid Lindblad,15,0.8225266666666666,1.0,78
+Valtteri Bottas + Carlos Sainz + Andrea Kimi Antonelli,20,0.8212650000000001,0.8,131
+Sergio Pérez + Oliver Bearman + Isack Hadjar,14,0.8204321428571429,0.0,1166
+Oscar Piastri + Liam Lawson + Oliver Bearman,15,0.8144033333333334,1.0,78
+Nico Hülkenberg + Liam Lawson + Arvid Lindblad,9,0.8135888888888889,0.0,1166
+Valtteri Bottas + Alexander Albon + Andrea Kimi Antonelli,19,0.8107868421052632,0.631578947368421,218
+Charles Leclerc + Andrea Kimi Antonelli + Isack Hadjar,41,0.8083329268292683,0.3170731707317073,599
+Nico Hülkenberg + Liam Lawson + Oliver Bearman,9,0.80005,0.0,1166
+Lance Stroll + Oscar Piastri + Andrea Kimi Antonelli,27,0.7954648148148148,1.0,78
+Fernando Alonso + Liam Lawson + Andrea Kimi Antonelli,23,0.791045652173913,0.5217391304347826,301
+Nico Hülkenberg + Lance Stroll + Andrea Kimi Antonelli,21,0.783902380952381,0.5714285714285714,253
+Lando Norris + Liam Lawson + Andrea Kimi Antonelli,33,0.7727575757575758,0.9090909090909091,105
+Oscar Piastri + Oliver Bearman + Arvid Lindblad,15,0.77185,1.0,78
+Valtteri Bottas + Liam Lawson + Arvid Lindblad,7,0.7711285714285714,0.0,1166
+Valtteri Bottas + Lance Stroll + Andrea Kimi Antonelli,19,0.7651342105263158,0.631578947368421,218
+George Russell + Andrea Kimi Antonelli + Isack Hadjar,41,0.7641841463414634,0.34146341463414637,555
+Fernando Alonso + Andrea Kimi Antonelli + Arvid Lindblad,23,0.7632934782608696,0.5217391304347826,301
+Fernando Alonso + Oliver Bearman + Andrea Kimi Antonelli,23,0.757995652173913,0.5217391304347826,301
+Pierre Gasly + Liam Lawson + Isack Hadjar,18,0.757825,0.5555555555555556,274
+Valtteri Bottas + Liam Lawson + Oliver Bearman,7,0.7537214285714287,0.0,1166
+Carlos Sainz + Liam Lawson + Isack Hadjar,19,0.7534736842105263,0.21052631578947367,841
+Lando Norris + Andrea Kimi Antonelli + Arvid Lindblad,33,0.7534151515151515,0.9090909090909091,105
+Lando Norris + Oliver Bearman + Andrea Kimi Antonelli,33,0.7497227272727272,0.9090909090909091,105
+Sergio Pérez + Franco Colapinto + Isack Hadjar,14,0.7416428571428572,0.5714285714285714,253
+Oscar Piastri + Liam Lawson + Franco Colapinto,15,0.7408666666666667,1.5333333333333334,27
+Alexander Albon + Liam Lawson + Isack Hadjar,18,0.7386472222222221,0.0,1166
+Nico Hülkenberg + Oscar Piastri + Isack Hadjar,25,0.7332200000000001,0.6,232
+Nico Hülkenberg + Oliver Bearman + Arvid Lindblad,9,0.7291277777777777,0.0,1166
+Charles Leclerc + Liam Lawson + Andrea Kimi Antonelli,37,0.7266067567567568,0.35135135135135137,530
+Pierre Gasly + Isack Hadjar + Arvid Lindblad,18,0.7223638888888889,0.5555555555555556,274
+Carlos Sainz + Isack Hadjar + Arvid Lindblad,19,0.719878947368421,0.21052631578947367,841
+Lando Norris + Franco Colapinto + Andrea Kimi Antonelli,33,0.7162969696969697,1.1515151515151516,63
+Pierre Gasly + Oliver Bearman + Isack Hadjar,18,0.7155944444444444,0.5555555555555556,274
+Sergio Pérez + Pierre Gasly + Andrea Kimi Antonelli,22,0.7137704545454545,1.0,78
+Carlos Sainz + Oliver Bearman + Isack Hadjar,19,0.7134657894736842,0.21052631578947367,841
+Valtteri Bottas + Oscar Piastri + Isack Hadjar,23,0.7133086956521739,0.6521739130434783,210
+Sergio Pérez + Carlos Sainz + Andrea Kimi Antonelli,23,0.7120913043478261,0.6956521739130435,189
+Fernando Alonso + Franco Colapinto + Andrea Kimi Antonelli,23,0.7100369565217391,0.8695652173913043,116
+Charles Leclerc + Andrea Kimi Antonelli + Arvid Lindblad,37,0.7093554054054053,0.35135135135135137,530
+Charles Leclerc + Oliver Bearman + Andrea Kimi Antonelli,37,0.7060621621621622,0.35135135135135137,530
+Alexander Albon + Isack Hadjar + Arvid Lindblad,18,0.7031861111111112,0.0,1166
+Oscar Piastri + Franco Colapinto + Arvid Lindblad,15,0.6983133333333335,1.5333333333333334,27
+Sergio Pérez + Alexander Albon + Andrea Kimi Antonelli,22,0.6980795454545454,0.5454545454545454,283
+Oscar Piastri + Liam Lawson + Gabriel Bortoleto,16,0.697365625,0.9375,100
+Lando Norris + Andrea Kimi Antonelli + Gabriel Bortoleto,34,0.6965485294117647,0.8823529411764706,115
+Alexander Albon + Oliver Bearman + Isack Hadjar,18,0.6964166666666666,0.0,1166
+Sergio Pérez + Gabriel Bortoleto + Isack Hadjar,15,0.69519,0.0,1166
+Lance Stroll + Liam Lawson + Isack Hadjar,18,0.6904583333333334,0.0,1166
+Oscar Piastri + Oliver Bearman + Franco Colapinto,15,0.69019,1.5333333333333334,27
+Fernando Alonso + Andrea Kimi Antonelli + Gabriel Bortoleto,24,0.6823208333333334,0.5,315
+George Russell + Liam Lawson + Andrea Kimi Antonelli,37,0.6776851351351352,0.3783783783783784,494
+Nico Hülkenberg + Liam Lawson + Franco Colapinto,9,0.6774888888888889,0.8888888888888888,110
+Charles Leclerc + Franco Colapinto + Andrea Kimi Antonelli,37,0.67625,0.5675675675675675,267
+Nico Hülkenberg + Valtteri Bottas + Isack Hadjar,17,0.6700294117647059,0.0,1166
+Valtteri Bottas + Oliver Bearman + Arvid Lindblad,7,0.6625357142857143,0.0,1166
+George Russell + Andrea Kimi Antonelli + Arvid Lindblad,37,0.6604337837837838,0.3783783783783784,494
+Charles Leclerc + Andrea Kimi Antonelli + Gabriel Bortoleto,38,0.6596342105263159,0.34210526315789475,554
+Sergio Pérez + Lance Stroll + Andrea Kimi Antonelli,22,0.6586522727272727,0.5454545454545454,283
+Carlos Sainz + Pierre Gasly + Andrea Kimi Antonelli,27,0.65825,0.9629629629629629,95
+Lando Norris + Oscar Piastri + Andrea Kimi Antonelli,45,0.6580822222222223,1.0,78
+Oscar Piastri + Gabriel Bortoleto + Arvid Lindblad,16,0.657471875,0.9375,100
+George Russell + Oliver Bearman + Andrea Kimi Antonelli,37,0.6571405405405405,0.3783783783783784,494
+Carlos Sainz + Franco Colapinto + Isack Hadjar,19,0.6554105263157896,0.631578947368421,218
+Lance Stroll + Isack Hadjar + Arvid Lindblad,18,0.6549972222222222,0.0,1166
+Pierre Gasly + Franco Colapinto + Isack Hadjar,18,0.6543138888888889,1.0,78
+Oscar Piastri + Oliver Bearman + Gabriel Bortoleto,16,0.64985625,0.9375,100
+Lance Stroll + Oliver Bearman + Isack Hadjar,18,0.6482277777777777,0.0,1166
+Carlos Sainz + Alexander Albon + Andrea Kimi Antonelli,27,0.6454648148148148,0.5925925925925926,239
+Pierre Gasly + Alexander Albon + Andrea Kimi Antonelli,26,0.644323076923077,0.8461538461538461,120
+Fernando Alonso + Oscar Piastri + Andrea Kimi Antonelli,35,0.6373357142857143,0.7714285714285715,157
+Alexander Albon + Franco Colapinto + Isack Hadjar,18,0.6351361111111111,0.4444444444444444,391
+Charles Leclerc + Oscar Piastri + Andrea Kimi Antonelli,49,0.6325948979591837,0.5714285714285714,253
+Nico Hülkenberg + Lando Norris + Andrea Kimi Antonelli,39,0.6307205128205128,0.7692307692307693,158
+Sergio Pérez + Oscar Piastri + Isack Hadjar,26,0.6291884615384615,0.5769230769230769,243
+George Russell + Franco Colapinto + Andrea Kimi Antonelli,37,0.6273283783783783,0.5945945945945946,238
+Carlos Sainz + Gabriel Bortoleto + Isack Hadjar,20,0.6248825,0.2,865
+Pierre Gasly + Gabriel Bortoleto + Isack Hadjar,19,0.6222368421052632,0.5263157894736842,297
+Nico Hülkenberg + Liam Lawson + Gabriel Bortoleto,10,0.614225,0.0,1166
+Carlos Sainz + Lance Stroll + Andrea Kimi Antonelli,27,0.6133388888888889,0.5925925925925926,239
+Valtteri Bottas + Lando Norris + Andrea Kimi Antonelli,37,0.6128027027027027,0.8108108108108109,129
+George Russell + Andrea Kimi Antonelli + Gabriel Bortoleto,38,0.612,0.3684210526315789,504
+Lance Stroll + Pierre Gasly + Andrea Kimi Antonelli,26,0.6109615384615384,0.8461538461538461,120
+Nico Hülkenberg + Franco Colapinto + Arvid Lindblad,9,0.6065666666666666,0.8888888888888888,110
+Nico Hülkenberg + Charles Leclerc + Andrea Kimi Antonelli,43,0.6042220930232558,0.3023255813953488,632
+Alexander Albon + Gabriel Bortoleto + Isack Hadjar,19,0.6040684210526316,0.0,1166
+Lance Stroll + Alexander Albon + Andrea Kimi Antonelli,26,0.5976846153846155,0.46153846153846156,365
+Fernando Alonso + Nico Hülkenberg + Andrea Kimi Antonelli,29,0.596246551724138,0.41379310344827586,443
+Valtteri Bottas + Liam Lawson + Franco Colapinto,7,0.5961428571428571,1.1428571428571428,64
+George Russell + Oscar Piastri + Andrea Kimi Antonelli,49,0.5956540816326531,0.5918367346938775,241
+Carlos Sainz + Oscar Piastri + Isack Hadjar,31,0.5944741935483872,0.6129032258064516,227
+Nico Hülkenberg + Oliver Bearman + Franco Colapinto,9,0.5930277777777777,0.8888888888888888,110
+Pierre Gasly + Oscar Piastri + Isack Hadjar,30,0.591785,0.8333333333333334,124
+Lance Stroll + Franco Colapinto + Isack Hadjar,18,0.5869472222222223,0.4444444444444444,391
+Valtteri Bottas + Charles Leclerc + Andrea Kimi Antonelli,41,0.586759756097561,0.3170731707317073,599
+Oscar Piastri + Franco Colapinto + Gabriel Bortoleto,16,0.580915625,1.4375,40
+Alexander Albon + Oscar Piastri + Isack Hadjar,30,0.5802783333333333,0.5,315
+Nico Hülkenberg + Oscar Piastri + Liam Lawson,21,0.5749190476190477,0.7142857142857143,179
+Lando Norris + Liam Lawson + Isack Hadjar,36,0.5712333333333334,0.5,315
+Fernando Alonso + Valtteri Bottas + Andrea Kimi Antonelli,27,0.5691388888888889,0.4444444444444444,391
+Nico Hülkenberg + Sergio Pérez + Isack Hadjar,20,0.5671649999999999,0.0,1166
+Sergio Pérez + Lando Norris + Andrea Kimi Antonelli,40,0.5656625,0.75,162
+Nico Hülkenberg + George Russell + Andrea Kimi Antonelli,43,0.5621267441860466,0.32558139534883723,584
+Lance Stroll + Gabriel Bortoleto + Isack Hadjar,19,0.5584157894736842,0.0,1166
+Lando Norris + Isack Hadjar + Arvid Lindblad,36,0.5535027777777778,0.5,315
+Lance Stroll + Oscar Piastri + Isack Hadjar,30,0.551365,0.5,315
+Nico Hülkenberg + Gabriel Bortoleto + Arvid Lindblad,10,0.5503950000000001,0.0,1166
+Lando Norris + Oliver Bearman + Isack Hadjar,36,0.5501180555555555,0.5,315
+Carlos Sainz + Lando Norris + Andrea Kimi Antonelli,45,0.5488066666666666,0.7555555555555555,161
+Charles Leclerc + Liam Lawson + Isack Hadjar,40,0.54869625,0.025,1117
+Pierre Gasly + Lando Norris + Andrea Kimi Antonelli,44,0.5459352272727273,0.9090909090909091,105
+Sergio Pérez + Charles Leclerc + Andrea Kimi Antonelli,44,0.5456806818181819,0.29545454545454547,646
+Nico Hülkenberg + Oscar Piastri + Arvid Lindblad,21,0.5445238095238095,0.7142857142857143,179
+Valtteri Bottas + George Russell + Andrea Kimi Antonelli,41,0.542610975609756,0.34146341463414637,555
+Nico Hülkenberg + Oscar Piastri + Oliver Bearman,21,0.5387214285714286,0.7142857142857143,179
+Nico Hülkenberg + Oliver Bearman + Gabriel Bortoleto,10,0.5382100000000001,0.0,1166
+Lando Norris + Alexander Albon + Andrea Kimi Antonelli,44,0.5380897727272727,0.6818181818181818,193
+Nico Hülkenberg + Carlos Sainz + Isack Hadjar,25,0.536524,0.16,897
+Sergio Pérez + Liam Lawson + Arvid Lindblad,10,0.5350699999999999,0.0,1166
+Valtteri Bottas + Oscar Piastri + Liam Lawson,19,0.5341526315789473,0.7894736842105263,148
+Charles Leclerc + Isack Hadjar + Arvid Lindblad,40,0.53273875,0.025,1117
+Carlos Sainz + Charles Leclerc + Andrea Kimi Antonelli,49,0.5322397959183673,0.3469387755102041,540
+Nico Hülkenberg + Pierre Gasly + Isack Hadjar,24,0.5307479166666667,0.4166666666666667,438
+Charles Leclerc + Oliver Bearman + Isack Hadjar,40,0.5296925,0.025,1117
+Pierre Gasly + Charles Leclerc + Andrea Kimi Antonelli,48,0.5292625,0.4791666666666667,345
+Valtteri Bottas + Liam Lawson + Gabriel Bortoleto,8,0.52723125,0.0,1166
+Sergio Pérez + Valtteri Bottas + Isack Hadjar,18,0.5232722222222222,0.0,1166
+Sergio Pérez + Liam Lawson + Oliver Bearman,10,0.5228849999999999,0.0,1166
+Charles Leclerc + Alexander Albon + Andrea Kimi Antonelli,48,0.5220708333333333,0.2708333333333333,701
+Lando Norris + Franco Colapinto + Isack Hadjar,36,0.5194777777777777,0.7222222222222222,175
+Lewis Hamilton + Andrea Kimi Antonelli + Isack Hadjar,67,0.5189171641791045,0.26865671641791045,709
+Lance Stroll + Lando Norris + Andrea Kimi Antonelli,44,0.5183761363636364,0.6818181818181818,193
+Nico Hülkenberg + Alexander Albon + Isack Hadjar,24,0.5163645833333333,0.0,1166
+Lando Norris + Oscar Piastri + Isack Hadjar,48,0.51410625,0.6875,190
+Fernando Alonso + Sergio Pérez + Andrea Kimi Antonelli,30,0.5106516666666666,0.4,457
+Fernando Alonso + Liam Lawson + Isack Hadjar,26,0.5099019230769231,0.0,1166
+Lando Norris + Gabriel Bortoleto + Isack Hadjar,37,0.50665,0.4864864864864865,339
+Valtteri Bottas + Franco Colapinto + Arvid Lindblad,7,0.5049571428571428,1.1428571428571428,64
+Sergio Pérez + George Russell + Andrea Kimi Antonelli,44,0.5045420454545454,0.3181818181818182,598
+Lance Stroll + Charles Leclerc + Andrea Kimi Antonelli,48,0.504,0.2708333333333333,701
+George Russell + Liam Lawson + Isack Hadjar,40,0.50344375,0.05,1051
+Charles Leclerc + Franco Colapinto + Isack Hadjar,40,0.50211625,0.225,814
+Charles Leclerc + Oscar Piastri + Isack Hadjar,52,0.5011644230769231,0.3076923076923077,616
+Valtteri Bottas + Oscar Piastri + Arvid Lindblad,19,0.5005578947368421,0.7894736842105263,148
+Valtteri Bottas + Carlos Sainz + Isack Hadjar,23,0.49950869565217393,0.17391304347826086,887
+Max Verstappen + Andrea Kimi Antonelli + Isack Hadjar,77,0.49760324675324674,0.4805194805194805,343
+Fernando Alonso + Carlos Sainz + Andrea Kimi Antonelli,35,0.4968385714285714,0.45714285714285713,379
+Carlos Sainz + George Russell + Andrea Kimi Antonelli,49,0.4952989795918367,0.3673469387755102,506
+Carlos Sainz + Liam Lawson + Arvid Lindblad,15,0.4947,0.26666666666666666,712
+Valtteri Bottas + Oscar Piastri + Oliver Bearman,19,0.49414473684210525,0.7894736842105263,148
+Fernando Alonso + Pierre Gasly + Andrea Kimi Antonelli,34,0.49159411764705874,0.6470588235294118,215
+Pierre Gasly + George Russell + Andrea Kimi Antonelli,48,0.4915520833333333,0.5,315
+Valtteri Bottas + Pierre Gasly + Isack Hadjar,22,0.491525,0.45454545454545453,380
+Charles Leclerc + Gabriel Bortoleto + Isack Hadjar,41,0.4909634146341464,0.024390243902439025,1123
+Charles Leclerc + Lando Norris + Andrea Kimi Antonelli,66,0.48982045454545453,0.4696969696969697,358
+Valtteri Bottas + Oliver Bearman + Franco Colapinto,7,0.48755,1.1428571428571428,64
+George Russell + Isack Hadjar + Arvid Lindblad,40,0.48748625,0.05,1051
+Carlos Sainz + Liam Lawson + Oliver Bearman,15,0.48657666666666666,0.26666666666666666,712
+Nico Hülkenberg + Oscar Piastri + Franco Colapinto,21,0.4861952380952382,1.0952380952380953,71
+Fernando Alonso + Isack Hadjar + Arvid Lindblad,26,0.48535192307692304,0.0,1166
+George Russell + Oliver Bearman + Isack Hadjar,40,0.48444,0.05,1051
+George Russell + Alexander Albon + Andrea Kimi Antonelli,48,0.4843604166666667,0.2916666666666667,653
+Pierre Gasly + Liam Lawson + Arvid Lindblad,14,0.4818107142857143,0.7142857142857143,179
+Fernando Alonso + Alexander Albon + Andrea Kimi Antonelli,34,0.48144117647058826,0.35294117647058826,523
+Fernando Alonso + Oliver Bearman + Isack Hadjar,26,0.48066538461538455,0.0,1166
+Nico Hülkenberg + Lance Stroll + Isack Hadjar,24,0.4802229166666666,0.0,1166
+Valtteri Bottas + Alexander Albon + Isack Hadjar,22,0.475834090909091,0.0,1166
+Pierre Gasly + Liam Lawson + Oliver Bearman,14,0.4731071428571427,0.7142857142857143,179
+Nico Hülkenberg + Lando Norris + Isack Hadjar,42,0.46813095238095237,0.42857142857142855,414
+George Russell + Oscar Piastri + Isack Hadjar,52,0.4663548076923077,0.3269230769230769,580
+Lance Stroll + George Russell + Andrea Kimi Antonelli,48,0.4662895833333333,0.2916666666666667,653
+Nico Hülkenberg + Oscar Piastri + Gabriel Bortoleto,22,0.4661340909090909,0.6818181818181818,193
+Lando Norris + George Russell + Andrea Kimi Antonelli,66,0.46239469696969693,0.48484848484848486,341
+Sergio Pérez + Oscar Piastri + Liam Lawson,22,0.4591681818181818,0.6818181818181818,193
+Sergio Pérez + Oliver Bearman + Arvid Lindblad,10,0.4590550000000001,0.0,1166
+Nico Hülkenberg + Charles Leclerc + Isack Hadjar,46,0.45749891304347823,0.021739130434782608,1134
+Alexander Albon + Liam Lawson + Arvid Lindblad,14,0.4571535714285714,0.0,1166
+Fernando Alonso + Oscar Piastri + Isack Hadjar,38,0.45710921052631576,0.39473684210526316,474
+George Russell + Franco Colapinto + Isack Hadjar,40,0.45686375000000007,0.25,745
+Fernando Alonso + Lance Stroll + Andrea Kimi Antonelli,34,0.45592941176470586,0.35294117647058826,523
+Charles Leclerc + George Russell + Andrea Kimi Antonelli,70,0.4557357142857143,0.21428571428571427,834
+Fernando Alonso + Lando Norris + Andrea Kimi Antonelli,52,0.45457211538461534,0.5769230769230769,243
+Lewis Hamilton + Liam Lawson + Andrea Kimi Antonelli,63,0.4525436507936508,0.2857142857142857,670
+Carlos Sainz + Oscar Piastri + Liam Lawson,27,0.45079629629629636,0.7037037037037037,186
+Alexander Albon + Liam Lawson + Oliver Bearman,14,0.44845,0.0,1166
+Valtteri Bottas + Gabriel Bortoleto + Arvid Lindblad,8,0.44744375,0.0,1166
+George Russell + Gabriel Bortoleto + Isack Hadjar,41,0.4468146341463414,0.04878048780487805,1057
+Fernando Alonso + Charles Leclerc + Andrea Kimi Antonelli,56,0.44680714285714285,0.23214285714285715,800
+Carlos Sainz + Oliver Bearman + Arvid Lindblad,15,0.4440233333333334,0.26666666666666666,712
+Valtteri Bottas + Lando Norris + Isack Hadjar,40,0.4434275,0.45,389
+Lewis Hamilton + Andrea Kimi Antonelli + Arvid Lindblad,63,0.4424119047619048,0.2857142857142857,670
+Pierre Gasly + Oscar Piastri + Liam Lawson,26,0.4421673076923077,0.9615384615384616,96
+Lewis Hamilton + Oliver Bearman + Andrea Kimi Antonelli,63,0.44047777777777775,0.2857142857142857,670
+Sergio Pérez + Carlos Sainz + Isack Hadjar,26,0.44005769230769226,0.15384615384615385,901
+Max Verstappen + Liam Lawson + Andrea Kimi Antonelli,73,0.4391541095890411,0.5068493150684932,311
+Fernando Alonso + Franco Colapinto + Isack Hadjar,26,0.43824038461538456,0.3076923076923077,616
+Valtteri Bottas + Lance Stroll + Isack Hadjar,22,0.4364068181818181,0.0,1166
+Valtteri Bottas + Oscar Piastri + Franco Colapinto,19,0.43608947368421047,1.2105263157894737,54
+Lewis Hamilton + Oscar Piastri + Andrea Kimi Antonelli,75,0.4349726666666666,0.44,406
+Valtteri Bottas + Charles Leclerc + Isack Hadjar,44,0.4345579545454546,0.022727272727272728,1132
+Valtteri Bottas + Oliver Bearman + Gabriel Bortoleto,8,0.4322125,0.0,1166
+Sergio Pérez + Pierre Gasly + Isack Hadjar,25,0.430654,0.4,457
+Max Verstappen + Andrea Kimi Antonelli + Arvid Lindblad,73,0.4304102739726028,0.5068493150684932,311
+Sergio Pérez + Oscar Piastri + Arvid Lindblad,22,0.4301545454545454,0.6818181818181818,193
+Alexander Albon + Oscar Piastri + Liam Lawson,26,0.4288903846153846,0.5769230769230769,243
+Max Verstappen + Oliver Bearman + Andrea Kimi Antonelli,73,0.428741095890411,0.5068493150684932,311
+Nico Hülkenberg + Franco Colapinto + Gabriel Bortoleto,10,0.42790500000000004,0.8,131
+Carlos Sainz + Pierre Gasly + Isack Hadjar,30,0.4278716666666667,0.4666666666666667,362
+Pierre Gasly + Oliver Bearman + Arvid Lindblad,14,0.4275142857142857,0.7142857142857143,179
+Carlos Sainz + Oscar Piastri + Arvid Lindblad,27,0.42715555555555557,0.7037037037037037,186
+Lando Norris + Liam Lawson + Arvid Lindblad,32,0.427153125,0.5625,268
+Max Verstappen + Oscar Piastri + Andrea Kimi Antonelli,85,0.4255405882352941,0.611764705882353,229
+Sergio Pérez + Oscar Piastri + Oliver Bearman,22,0.42461590909090907,0.6818181818181818,193
+Fernando Alonso + Gabriel Bortoleto + Isack Hadjar,27,0.42367037037037036,0.0,1166
+Lando Norris + Liam Lawson + Oliver Bearman,32,0.4233453125,0.5625,268
+Lewis Hamilton + Franco Colapinto + Andrea Kimi Antonelli,63,0.4229690476190475,0.4126984126984127,445
+Carlos Sainz + Oscar Piastri + Oliver Bearman,27,0.4226425925925926,0.7037037037037037,186
+Lando Norris + Oscar Piastri + Liam Lawson,44,0.41863409090909093,0.75,162
+Nico Hülkenberg + George Russell + Isack Hadjar,46,0.41814891304347823,0.043478260869565216,1068
+Charles Leclerc + Liam Lawson + Arvid Lindblad,36,0.4181208333333334,0.027777777777777776,1111
+Pierre Gasly + Oscar Piastri + Arvid Lindblad,26,0.4176173076923077,0.9615384615384616,96
+Lewis Hamilton + Andrea Kimi Antonelli + Gabriel Bortoleto,64,0.4170609375,0.28125,679
+Sergio Pérez + Alexander Albon + Isack Hadjar,25,0.41684599999999994,0.0,1166
+Valtteri Bottas + Oscar Piastri + Gabriel Bortoleto,20,0.41652749999999994,0.75,162
+Carlos Sainz + Alexander Albon + Isack Hadjar,30,0.416365,0.13333333333333333,915
+Charles Leclerc + Liam Lawson + Oliver Bearman,36,0.41473611111111114,0.027777777777777776,1111
+Fernando Alonso + George Russell + Andrea Kimi Antonelli,56,0.41448392857142863,0.25,745
+Max Verstappen + Franco Colapinto + Andrea Kimi Antonelli,73,0.4136308219178082,0.6164383561643836,224
+Carlos Sainz + Liam Lawson + Franco Colapinto,15,0.41303999999999996,0.8,131
+Pierre Gasly + Oscar Piastri + Oliver Bearman,26,0.4129307692307693,0.9615384615384616,96
+Sergio Pérez + Liam Lawson + Franco Colapinto,10,0.4125800000000001,0.8,131
+Charles Leclerc + Oscar Piastri + Liam Lawson,48,0.4125697916666667,0.3333333333333333,559
+Carlos Sainz + Lando Norris + Isack Hadjar,48,0.4116604166666667,0.4583333333333333,372
+Sergio Pérez + Lando Norris + Isack Hadjar,43,0.41139302325581395,0.4186046511627907,429
+Max Verstappen + Andrea Kimi Antonelli + Gabriel Bortoleto,74,0.40864729729729726,0.5,315
+Pierre Gasly + Alexander Albon + Isack Hadjar,29,0.40744137931034485,0.3448275862068966,546
+Carlos Sainz + Charles Leclerc + Isack Hadjar,52,0.4065990384615385,0.09615384615384616,959
+Pierre Gasly + Lando Norris + Isack Hadjar,47,0.40605425531914896,0.5957446808510638,236
+Sergio Pérez + Charles Leclerc + Isack Hadjar,47,0.4058159574468085,0.02127659574468085,1136
+Alexander Albon + Oscar Piastri + Arvid Lindblad,26,0.40434038461538463,0.5769230769230769,243
+Lando Norris + Oscar Piastri + Arvid Lindblad,44,0.4041272727272727,0.75,162
+Lando Norris + Oliver Bearman + Arvid Lindblad,32,0.4033984375,0.5625,268
+Alexander Albon + Oliver Bearman + Arvid Lindblad,14,0.40285714285714286,0.0,1166
+Lando Norris + Oscar Piastri + Oliver Bearman,44,0.40135795454545453,0.75,162
+Pierre Gasly + Charles Leclerc + Isack Hadjar,51,0.4013333333333334,0.21568627450980393,831
+Lewis Hamilton + Nico Hülkenberg + Andrea Kimi Antonelli,69,0.40010652173913047,0.2608695652173913,726
+Alexander Albon + Oscar Piastri + Oliver Bearman,26,0.39965384615384614,0.5769230769230769,243
+Charles Leclerc + Oscar Piastri + Arvid Lindblad,48,0.399271875,0.3333333333333333,559
+Lando Norris + Alexander Albon + Isack Hadjar,47,0.39870957446808514,0.3829787234042553,486
+Charles Leclerc + Oliver Bearman + Arvid Lindblad,36,0.39700555555555556,0.027777777777777776,1111
+Charles Leclerc + Lando Norris + Isack Hadjar,69,0.3969789855072464,0.2753623188405797,691
+Charles Leclerc + Oscar Piastri + Oliver Bearman,48,0.3967333333333333,0.3333333333333333,559
+Lance Stroll + Oscar Piastri + Liam Lawson,26,0.3955288461538462,0.5769230769230769,243
+Lance Stroll + Liam Lawson + Arvid Lindblad,14,0.39519642857142856,0.0,1166
+Nico Hülkenberg + Valtteri Bottas + Liam Lawson,13,0.3948692307692308,0.0,1166
+Charles Leclerc + Alexander Albon + Isack Hadjar,51,0.394564705882353,0.0196078431372549,1147
+Nico Hülkenberg + Max Verstappen + Andrea Kimi Antonelli,79,0.3943715189873418,0.46835443037974683,361
+Pierre Gasly + Liam Lawson + Franco Colapinto,14,0.39431785714285716,1.2857142857142858,49
+Valtteri Bottas + George Russell + Isack Hadjar,44,0.3934193181818182,0.045454545454545456,1066
+Carlos Sainz + Liam Lawson + Gabriel Bortoleto,16,0.390028125,0.25,745
+Lando Norris + Liam Lawson + Franco Colapinto,32,0.388875,0.8125,126
+Carlos Sainz + Lance Stroll + Isack Hadjar,30,0.38745166666666664,0.13333333333333333,915
+Lance Stroll + Liam Lawson + Oliver Bearman,14,0.38649285714285714,0.0,1166
+Fernando Alonso + Nico Hülkenberg + Isack Hadjar,32,0.3860796875,0.0,1166
+Charles Leclerc + Liam Lawson + Franco Colapinto,36,0.38409583333333336,0.25,745
+Lewis Hamilton + Valtteri Bottas + Andrea Kimi Antonelli,67,0.38332761194029846,0.26865671641791045,709
+Sergio Pérez + Lance Stroll + Isack Hadjar,25,0.38215,0.0,1166
+Carlos Sainz + Oscar Piastri + Franco Colapinto,27,0.38178888888888884,1.0,78
+Lance Stroll + Lando Norris + Isack Hadjar,47,0.3802542553191489,0.3829787234042553,486
+Valtteri Bottas + Max Verstappen + Andrea Kimi Antonelli,77,0.3796227272727273,0.4805194805194805,343
+Sergio Pérez + Liam Lawson + Gabriel Bortoleto,11,0.37914999999999993,0.0,1166
+Lando Norris + Liam Lawson + Gabriel Bortoleto,33,0.37845,0.5454545454545454,283
+Lance Stroll + Charles Leclerc + Isack Hadjar,51,0.37755686274509803,0.0196078431372549,1147
+Lance Stroll + Pierre Gasly + Isack Hadjar,29,0.3775310344827586,0.3448275862068966,546
+Lando Norris + Oscar Piastri + Franco Colapinto,44,0.37628863636363635,0.9318181818181818,103
+Charles Leclerc + Liam Lawson + Gabriel Bortoleto,37,0.374927027027027,0.02702702702702703,1114
+George Russell + Oscar Piastri + Liam Lawson,48,0.374859375,0.3541666666666667,520
+Sergio Pérez + Oscar Piastri + Franco Colapinto,22,0.37447727272727277,1.0454545454545454,77
+Charles Leclerc + Oscar Piastri + Franco Colapinto,48,0.373753125,0.5,315
+Carlos Sainz + George Russell + Isack Hadjar,52,0.37178942307692303,0.11538461538461539,937
+Pierre Gasly + Liam Lawson + Gabriel Bortoleto,15,0.37101999999999996,0.6666666666666666,204
+Lance Stroll + Oscar Piastri + Arvid Lindblad,26,0.3709788461538462,0.5769230769230769,243
+Lando Norris + George Russell + Isack Hadjar,69,0.37074565217391303,0.2898550724637681,660
+Pierre Gasly + Oscar Piastri + Franco Colapinto,26,0.3705057692307692,1.2692307692307692,52
+Carlos Sainz + Franco Colapinto + Arvid Lindblad,15,0.3704866666666667,0.8,131
+Nico Hülkenberg + Valtteri Bottas + Oscar Piastri,25,0.36984,0.6,232
+Carlos Sainz + Oscar Piastri + Gabriel Bortoleto,28,0.3697553571428572,0.6785714285714286,200
+Alexander Albon + Liam Lawson + Franco Colapinto,14,0.3696607142857143,0.5714285714285714,253
+Lewis Hamilton + Carlos Sainz + Andrea Kimi Antonelli,75,0.36940733333333337,0.29333333333333333,649
+Charles Leclerc + George Russell + Isack Hadjar,73,0.3693821917808219,0.0410958904109589,1084
+Lewis Hamilton + Lando Norris + Andrea Kimi Antonelli,92,0.3690646739130435,0.391304347826087,479
+Lando Norris + Franco Colapinto + Arvid Lindblad,32,0.368928125,0.8125,126
+Lando Norris + Oscar Piastri + Gabriel Bortoleto,45,0.3689233333333334,0.7333333333333333,171
+Lewis Hamilton + Charles Leclerc + Andrea Kimi Antonelli,96,0.3680979166666667,0.19791666666666666,868
+George Russell + Liam Lawson + Arvid Lindblad,36,0.3678402777777777,0.05555555555555555,1045
+Max Verstappen + Carlos Sainz + Andrea Kimi Antonelli,85,0.36768882352941173,0.4823529411764706,342
+Max Verstappen + Lando Norris + Andrea Kimi Antonelli,102,0.36766617647058825,0.5392156862745098,290
+Sergio Pérez + George Russell + Isack Hadjar,47,0.3673031914893617,0.0425531914893617,1074
+Charles Leclerc + Oscar Piastri + Gabriel Bortoleto,49,0.36704081632653063,0.32653061224489793,582
+Max Verstappen + Charles Leclerc + Andrea Kimi Antonelli,106,0.3668433962264151,0.3584905660377358,518
+Charles Leclerc + Franco Colapinto + Arvid Lindblad,36,0.36636527777777783,0.25,745
+Lance Stroll + Oscar Piastri + Oliver Bearman,26,0.3662923076923077,0.5769230769230769,243
+Lewis Hamilton + Sergio Pérez + Andrea Kimi Antonelli,70,0.366225,0.2571428571428571,730
+Pierre Gasly + George Russell + Isack Hadjar,51,0.3658411764705882,0.23529411764705882,787
+Lance Stroll + Alexander Albon + Isack Hadjar,29,0.36562758620689656,0.0,1166
+Lewis Hamilton + Pierre Gasly + Andrea Kimi Antonelli,74,0.36527567567567565,0.3783783783783784,494
+Lando Norris + Oliver Bearman + Franco Colapinto,32,0.3651203125,0.8125,126
+Sergio Pérez + Max Verstappen + Andrea Kimi Antonelli,80,0.364796875,0.4625,364
+George Russell + Liam Lawson + Oliver Bearman,36,0.3644555555555556,0.05555555555555555,1045
+Max Verstappen + Pierre Gasly + Andrea Kimi Antonelli,84,0.3640285714285714,0.5595238095238095,272
+Charles Leclerc + Oliver Bearman + Franco Colapinto,36,0.3629805555555556,0.25,745
+Carlos Sainz + Oliver Bearman + Franco Colapinto,15,0.3623633333333333,0.8,131
+George Russell + Oscar Piastri + Arvid Lindblad,48,0.3615614583333333,0.3541666666666667,520
+Lewis Hamilton + Alexander Albon + Andrea Kimi Antonelli,74,0.3606108108108108,0.24324324324324326,771
+Sergio Pérez + Oscar Piastri + Gabriel Bortoleto,23,0.36014565217391303,0.6521739130434783,210
+Max Verstappen + Alexander Albon + Andrea Kimi Antonelli,84,0.35991904761904764,0.44047619047619047,403
+Lando Norris + Gabriel Bortoleto + Arvid Lindblad,33,0.3591075757575757,0.5454545454545454,283
+George Russell + Alexander Albon + Isack Hadjar,51,0.35907254901960783,0.0392156862745098,1089
+George Russell + Oscar Piastri + Oliver Bearman,48,0.3590229166666667,0.3541666666666667,520
+Pierre Gasly + Oscar Piastri + Gabriel Bortoleto,27,0.35844444444444445,0.9259259259259259,104
+Charles Leclerc + Gabriel Bortoleto + Arvid Lindblad,37,0.35767567567567565,0.02702702702702703,1114
+Alexander Albon + Oscar Piastri + Franco Colapinto,26,0.35722884615384615,0.8846153846153846,113
+Lewis Hamilton + Liam Lawson + Isack Hadjar,66,0.35717651515151516,0.09090909090909091,965
+Max Verstappen + Liam Lawson + Isack Hadjar,76,0.3568638157894737,0.32894736842105265,570
+Lando Norris + Oliver Bearman + Gabriel Bortoleto,33,0.3554151515151515,0.5454545454545454,283
+Lewis Hamilton + Oscar Piastri + Isack Hadjar,78,0.35495320512820516,0.2692307692307692,707
+Max Verstappen + Oscar Piastri + Isack Hadjar,88,0.3549357954545455,0.45454545454545453,380
+Charles Leclerc + Oliver Bearman + Gabriel Bortoleto,37,0.3543824324324324,0.02702702702702703,1114
+Nico Hülkenberg + Lando Norris + Liam Lawson,38,0.3527447368421052,0.47368421052631576,353
+Nico Hülkenberg + Charles Leclerc + Liam Lawson,42,0.3520892857142857,0.023809523809523808,1125
+Nico Hülkenberg + Lando Norris + Oscar Piastri,50,0.35034,0.66,209
+Carlos Sainz + Gabriel Bortoleto + Arvid Lindblad,16,0.350134375,0.25,745
+Nico Hülkenberg + Charles Leclerc + Oscar Piastri,54,0.3500083333333333,0.2962962962962963,645
+Max Verstappen + George Russell + Andrea Kimi Antonelli,106,0.34976698113207544,0.36792452830188677,505
+Max Verstappen + Lance Stroll + Andrea Kimi Antonelli,84,0.34959285714285715,0.44047619047619047,403
+Lewis Hamilton + George Russell + Andrea Kimi Antonelli,96,0.3492427083333333,0.20833333333333334,850
+Lewis Hamilton + Lance Stroll + Andrea Kimi Antonelli,74,0.34888918918918915,0.24324324324324326,771
+Sergio Pérez + Franco Colapinto + Arvid Lindblad,10,0.34875,0.8,131
+Pierre Gasly + Franco Colapinto + Arvid Lindblad,14,0.348725,1.2857142857142858,49
+Max Verstappen + Isack Hadjar + Arvid Lindblad,76,0.3484651315789474,0.32894736842105265,570
+Alexander Albon + Liam Lawson + Gabriel Bortoleto,15,0.3480066666666667,0.0,1166
+Fernando Alonso + Valtteri Bottas + Isack Hadjar,30,0.34767166666666666,0.0,1166
+Lewis Hamilton + Isack Hadjar + Arvid Lindblad,66,0.347505303030303,0.09090909090909091,965
+Max Verstappen + Oliver Bearman + Isack Hadjar,76,0.34686184210526316,0.32894736842105265,570
+George Russell + Oliver Bearman + Arvid Lindblad,36,0.346725,0.05555555555555555,1045
+Nico Hülkenberg + Valtteri Bottas + Arvid Lindblad,13,0.3457692307692308,0.0,1166
+Alexander Albon + Oscar Piastri + Gabriel Bortoleto,27,0.3456592592592593,0.5555555555555556,274
+Lewis Hamilton + Oliver Bearman + Isack Hadjar,66,0.3456590909090909,0.09090909090909091,965
+Carlos Sainz + Oliver Bearman + Gabriel Bortoleto,16,0.34251875,0.25,745
+Lance Stroll + George Russell + Isack Hadjar,51,0.342064705882353,0.0392156862745098,1089
+Nico Hülkenberg + Carlos Sainz + Oscar Piastri,33,0.34147272727272726,0.5757575757575758,252
+Lance Stroll + Oliver Bearman + Arvid Lindblad,14,0.3409,0.0,1166
+Nico Hülkenberg + Carlos Sainz + Liam Lawson,21,0.34075714285714287,0.19047619047619047,874
+Fernando Alonso + Charles Leclerc + Isack Hadjar,59,0.3404169491525424,0.01694915254237288,1160
+Pierre Gasly + Oliver Bearman + Franco Colapinto,14,0.34002142857142853,1.2857142857142858,49
+Fernando Alonso + Lando Norris + Isack Hadjar,55,0.3400209090909091,0.32727272727272727,578
+Nico Hülkenberg + Charles Leclerc + Arvid Lindblad,42,0.33689166666666664,0.023809523809523808,1125
+Sergio Pérez + Oliver Bearman + Franco Colapinto,10,0.336565,0.8,131
+Nico Hülkenberg + Valtteri Bottas + Oliver Bearman,13,0.3363961538461539,0.0,1166
+George Russell + Oscar Piastri + Franco Colapinto,48,0.33604270833333333,0.5208333333333334,304
+Nico Hülkenberg + Lando Norris + Arvid Lindblad,38,0.33594736842105266,0.47368421052631576,353
+Nico Hülkenberg + Charles Leclerc + Oliver Bearman,42,0.33399047619047617,0.023809523809523808,1125
+George Russell + Liam Lawson + Franco Colapinto,36,0.3338152777777778,0.2777777777777778,683
+Nico Hülkenberg + Lando Norris + Oliver Bearman,38,0.3327407894736842,0.47368421052631576,353
+Max Verstappen + Franco Colapinto + Isack Hadjar,76,0.33234802631578947,0.4342105263157895,410
+Nico Hülkenberg + Pierre Gasly + Oscar Piastri,32,0.3310453125,0.78125,156
+George Russell + Oscar Piastri + Gabriel Bortoleto,49,0.3301,0.3469387755102041,540
+Lewis Hamilton + Franco Colapinto + Isack Hadjar,66,0.3289462121212121,0.21212121212121213,839
+Max Verstappen + Gabriel Bortoleto + Isack Hadjar,77,0.3286142857142857,0.3246753246753247,585
+Nico Hülkenberg + Sergio Pérez + Oscar Piastri,28,0.32852857142857145,0.5357142857142857,294
+Pierre Gasly + Gabriel Bortoleto + Arvid Lindblad,15,0.32846666666666663,0.6666666666666666,204
+Fernando Alonso + Max Verstappen + Andrea Kimi Antonelli,92,0.32820652173913045,0.40217391304347827,455
+Charles Leclerc + Lando Norris + Oscar Piastri,77,0.32788376623376625,0.44155844155844154,398
+Fernando Alonso + Carlos Sainz + Isack Hadjar,38,0.32770394736842107,0.10526315789473684,945
+Fernando Alonso + Oscar Piastri + Liam Lawson,34,0.3268514705882353,0.4411764705882353,399
+Valtteri Bottas + Charles Leclerc + Oscar Piastri,52,0.3264625,0.3076923076923077,616
+George Russell + Liam Lawson + Gabriel Bortoleto,37,0.3260054054054054,0.05405405405405406,1048
+Charles Leclerc + Lando Norris + Liam Lawson,65,0.32514384615384617,0.2923076923076923,650
+Lewis Hamilton + Fernando Alonso + Andrea Kimi Antonelli,82,0.32496341463414635,0.21951219512195122,822
+Valtteri Bottas + Lando Norris + Oscar Piastri,48,0.32484583333333333,0.6875,190
+Lewis Hamilton + Gabriel Bortoleto + Isack Hadjar,67,0.3247059701492537,0.08955223880597014,972
+Charles Leclerc + Franco Colapinto + Gabriel Bortoleto,37,0.32457027027027024,0.24324324324324326,771
+Alexander Albon + Franco Colapinto + Arvid Lindblad,14,0.32406785714285713,0.5714285714285714,253
+Nico Hülkenberg + Pierre Gasly + Liam Lawson,20,0.3240375,0.5,315
+Lance Stroll + Oscar Piastri + Franco Colapinto,26,0.3238673076923077,0.8846153846153846,113
+Lando Norris + Franco Colapinto + Gabriel Bortoleto,33,0.3219893939393939,0.7878787878787878,154
+Valtteri Bottas + Charles Leclerc + Liam Lawson,40,0.32158374999999995,0.025,1117
+Sergio Pérez + Gabriel Bortoleto + Arvid Lindblad,11,0.3211227272727273,0.0,1166
+Pierre Gasly + Oliver Bearman + Gabriel Bortoleto,15,0.3203433333333333,0.6666666666666666,204
+Nico Hülkenberg + Alexander Albon + Oscar Piastri,32,0.3202578125,0.46875,359
+Nico Hülkenberg + Max Verstappen + Isack Hadjar,82,0.3197408536585366,0.3048780487804878,626
+Valtteri Bottas + Lando Norris + Liam Lawson,36,0.31888611111111115,0.5,315
+Fernando Alonso + Pierre Gasly + Isack Hadjar,37,0.3183135135135135,0.2702702702702703,704
+Nico Hülkenberg + Sergio Pérez + Liam Lawson,16,0.31788125,0.0,1166
+Carlos Sainz + Charles Leclerc + Oscar Piastri,60,0.31664416666666667,0.3333333333333333,559
+Nico Hülkenberg + George Russell + Oscar Piastri,54,0.31648796296296294,0.3148148148148148,606
+George Russell + Franco Colapinto + Arvid Lindblad,36,0.3160847222222222,0.2777777777777778,683
+Alexander Albon + Oliver Bearman + Franco Colapinto,14,0.3153642857142857,0.5714285714285714,253
+Charles Leclerc + Lando Norris + Arvid Lindblad,65,0.3153238461538461,0.2923076923076923,650
+Lewis Hamilton + Nico Hülkenberg + Isack Hadjar,72,0.31487152777777777,0.08333333333333333,992
+Fernando Alonso + Sergio Pérez + Isack Hadjar,33,0.3146348484848485,0.0,1166
+Carlos Sainz + Lando Norris + Oscar Piastri,56,0.31455714285714287,0.6607142857142857,208
+Lance Stroll + Oscar Piastri + Gabriel Bortoleto,27,0.31353333333333333,0.5555555555555556,274
+Charles Leclerc + Lando Norris + Oliver Bearman,65,0.31344923076923076,0.2923076923076923,650
+George Russell + Oliver Bearman + Franco Colapinto,36,0.3127,0.2777777777777778,683
+Max Verstappen + Charles Leclerc + Isack Hadjar,109,0.311456880733945,0.23853211009174313,780
+Pierre Gasly + Charles Leclerc + Oscar Piastri,59,0.3105677966101695,0.4406779661016949,402
+Nico Hülkenberg + Carlos Sainz + Arvid Lindblad,21,0.3103619047619048,0.19047619047619047,874
+Max Verstappen + Lando Norris + Isack Hadjar,105,0.31014619047619046,0.4095238095238095,447
+Carlos Sainz + Charles Leclerc + Liam Lawson,48,0.31012395833333334,0.10416666666666667,947
+Sergio Pérez + Oliver Bearman + Gabriel Bortoleto,11,0.31004545454545457,0.0,1166
+Fernando Alonso + George Russell + Isack Hadjar,59,0.3097372881355932,0.03389830508474576,1105
+Nico Hülkenberg + George Russell + Liam Lawson,42,0.30899166666666666,0.047619047619047616,1059
+Fernando Alonso + Alexander Albon + Isack Hadjar,37,0.30898378378378377,0.0,1166
+George Russell + Gabriel Bortoleto + Arvid Lindblad,37,0.3087540540540541,0.05405405405405406,1048
+Fernando Alonso + Oscar Piastri + Arvid Lindblad,34,0.3080779411764705,0.4411764705882353,399
+Pierre Gasly + Lando Norris + Oscar Piastri,55,0.30800090909090905,0.7818181818181819,155
+Sergio Pérez + Charles Leclerc + Oscar Piastri,55,0.3077972727272727,0.2909090909090909,656
+Nico Hülkenberg + Charles Leclerc + Franco Colapinto,42,0.3077273809523809,0.21428571428571427,834
+Lance Stroll + Liam Lawson + Franco Colapinto,14,0.3077035714285714,0.5714285714285714,253
+Lewis Hamilton + Charles Leclerc + Isack Hadjar,99,0.3070787878787879,0.0707070707070707,1030
+Lewis Hamilton + Max Verstappen + Andrea Kimi Antonelli,132,0.3069030303030303,0.32575757575757575,583
+Carlos Sainz + Lando Norris + Liam Lawson,44,0.306875,0.5,315
+Nico Hülkenberg + Alexander Albon + Liam Lawson,20,0.3067775,0.0,1166
+Charles Leclerc + George Russell + Oscar Piastri,81,0.3064246913580247,0.2222222222222222,819
+Valtteri Bottas + Charles Leclerc + Arvid Lindblad,40,0.30562625,0.025,1117
+George Russell + Oliver Bearman + Gabriel Bortoleto,37,0.3054608108108108,0.05405405405405406,1048
+Alexander Albon + Gabriel Bortoleto + Arvid Lindblad,15,0.3054533333333333,0.0,1166
+Lewis Hamilton + Lando Norris + Isack Hadjar,95,0.30544578947368417,0.25263157894736843,743
+Sergio Pérez + Lando Norris + Oscar Piastri,51,0.30481176470588234,0.6470588235294118,215
+Charles Leclerc + Alexander Albon + Oscar Piastri,59,0.3047169491525424,0.2711864406779661,698
+Nico Hülkenberg + Carlos Sainz + Oliver Bearman,21,0.3045595238095238,0.19047619047619047,874
+Fernando Alonso + Oscar Piastri + Oliver Bearman,34,0.3044941176470588,0.4411764705882353,399
+Lando Norris + George Russell + Oscar Piastri,77,0.30437597402597405,0.45454545454545453,380
+Nico Hülkenberg + Lando Norris + Franco Colapinto,38,0.30371315789473685,0.6842105263157895,192
+Valtteri Bottas + Max Verstappen + Isack Hadjar,80,0.303679375,0.3125,607
+Valtteri Bottas + Charles Leclerc + Oliver Bearman,40,0.30257999999999996,0.025,1117
+Pierre Gasly + Charles Leclerc + Liam Lawson,47,0.3023574468085106,0.23404255319148937,794
+Lando Norris + Alexander Albon + Oscar Piastri,55,0.3017245454545454,0.6,232
+Nico Hülkenberg + Charles Leclerc + Gabriel Bortoleto,43,0.3016139534883721,0.023255813953488372,1128
+Valtteri Bottas + Carlos Sainz + Oscar Piastri,31,0.3014258064516129,0.6129032258064516,227
+Valtteri Bottas + Lando Norris + Arvid Lindblad,36,0.30115555555555557,0.5,315
+Charles Leclerc + George Russell + Liam Lawson,69,0.3001115942028985,0.043478260869565216,1068
+Max Verstappen + Carlos Sainz + Isack Hadjar,88,0.29905625,0.32954545454545453,568
+Pierre Gasly + Lando Norris + Liam Lawson,43,0.2983104651162791,0.6511627906976745,212
+Sergio Pérez + Charles Leclerc + Liam Lawson,43,0.29805,0.023255813953488372,1128
+Valtteri Bottas + Lando Norris + Oliver Bearman,36,0.2977708333333333,0.5,315
+Max Verstappen + Oscar Piastri + Liam Lawson,84,0.29734702380952377,0.47619047619047616,346
+Alexander Albon + Oliver Bearman + Gabriel Bortoleto,15,0.29733,0.0,1166
+Lando Norris + George Russell + Liam Lawson,65,0.2972961538461539,0.3076923076923077,616
+Nico Hülkenberg + Lando Norris + Gabriel Bortoleto,39,0.297075641025641,0.46153846153846156,365
+Carlos Sainz + Charles Leclerc + Arvid Lindblad,48,0.29682604166666665,0.10416666666666667,947
+Charles Leclerc + Lando Norris + Franco Colapinto,65,0.2964792307692308,0.4153846153846154,442
+Lewis Hamilton + Valtteri Bottas + Isack Hadjar,70,0.29637642857142854,0.08571428571428572,985
+Charles Leclerc + Alexander Albon + Liam Lawson,47,0.29501276595744685,0.02127659574468085,1136
+Max Verstappen + George Russell + Isack Hadjar,109,0.29485045871559634,0.24770642201834864,758
+Max Verstappen + Pierre Gasly + Isack Hadjar,87,0.2947333333333333,0.40229885057471265,453
+Valtteri Bottas + Franco Colapinto + Gabriel Bortoleto,8,0.29433125,1.0,78
+Carlos Sainz + Charles Leclerc + Oliver Bearman,48,0.2942875,0.10416666666666667,947
+Nico Hülkenberg + George Russell + Arvid Lindblad,42,0.2937940476190476,0.047619047619047616,1059
+Nico Hülkenberg + Lance Stroll + Oscar Piastri,32,0.2931515625,0.46875,359
+Sergio Pérez + Lando Norris + Liam Lawson,39,0.29314615384615383,0.46153846153846156,365
+Charles Leclerc + Lando Norris + Gabriel Bortoleto,66,0.2926666666666667,0.2878787878787879,665
+Carlos Sainz + Lando Norris + Arvid Lindblad,44,0.2923681818181818,0.5,315
+Sergio Pérez + Max Verstappen + Isack Hadjar,83,0.2921343373493976,0.30120481927710846,633
+Nico Hülkenberg + Pierre Gasly + Arvid Lindblad,20,0.29212250000000006,0.5,315
+Lewis Hamilton + Carlos Sainz + Isack Hadjar,78,0.2919096153846154,0.1282051282051282,920
+Valtteri Bottas + George Russell + Oscar Piastri,52,0.2916528846153847,0.3269230769230769,580
+Nico Hülkenberg + George Russell + Oliver Bearman,42,0.2908928571428572,0.047619047619047616,1059
+Charles Leclerc + George Russell + Arvid Lindblad,69,0.2908608695652174,0.043478260869565216,1068
+Max Verstappen + Alexander Albon + Isack Hadjar,87,0.29076551724137933,0.28735632183908044,666
+Lando Norris + Alexander Albon + Liam Lawson,43,0.29028255813953485,0.4186046511627907,429
+Lance Stroll + Liam Lawson + Gabriel Bortoleto,15,0.29018,0.0,1166
+Lance Stroll + Charles Leclerc + Oscar Piastri,59,0.2900152542372882,0.2711864406779661,698
+Max Verstappen + Oscar Piastri + Arvid Lindblad,84,0.2897482142857143,0.47619047619047616,346
+Carlos Sainz + Lando Norris + Oliver Bearman,44,0.2895988636363636,0.5,315
+Lewis Hamilton + Oscar Piastri + Liam Lawson,74,0.28958310810810806,0.28378378378378377,674
+Fernando Alonso + Liam Lawson + Arvid Lindblad,22,0.2891795454545454,0.0,1166
+Charles Leclerc + George Russell + Oliver Bearman,69,0.2890949275362319,0.043478260869565216,1068
+Valtteri Bottas + Pierre Gasly + Oscar Piastri,30,0.2889683333333333,0.8333333333333334,124
+Lewis Hamilton + George Russell + Isack Hadjar,99,0.2887949494949495,0.08080808080808081,1005
+Pierre Gasly + Charles Leclerc + Arvid Lindblad,47,0.2887765957446808,0.23404255319148937,794
+Max Verstappen + Oscar Piastri + Oliver Bearman,84,0.2882976190476191,0.47619047619047616,346
+Lando Norris + George Russell + Arvid Lindblad,65,0.2874761538461538,0.3076923076923077,616
+Lewis Hamilton + Pierre Gasly + Isack Hadjar,77,0.28693246753246754,0.2077922077922078,851
+Carlos Sainz + George Russell + Oscar Piastri,60,0.2864758333333333,0.35,534
+Pierre Gasly + Charles Leclerc + Oliver Bearman,47,0.28618404255319146,0.23404255319148937,794
+Nico Hülkenberg + Pierre Gasly + Oliver Bearman,20,0.28603,0.5,315
+Lance Stroll + Lando Norris + Oscar Piastri,55,0.28595363636363635,0.6,232
+Lando Norris + George Russell + Oliver Bearman,65,0.28560153846153846,0.3076923076923077,616
+Fernando Alonso + Lance Stroll + Isack Hadjar,37,0.28554054054054057,0.0,1166
+Nico Hülkenberg + Charles Leclerc + Lando Norris,71,0.28495,0.2676056338028169,711
+Fernando Alonso + Liam Lawson + Oliver Bearman,22,0.2836409090909091,0.0,1166
+Lewis Hamilton + Sergio Pérez + Isack Hadjar,73,0.28355,0.0821917808219178,995
+Pierre Gasly + Lando Norris + Arvid Lindblad,43,0.28346627906976746,0.6511627906976745,212
+Sergio Pérez + Charles Leclerc + Arvid Lindblad,43,0.2832058139534884,0.023255813953488372,1128
+Lewis Hamilton + Alexander Albon + Isack Hadjar,77,0.2824493506493506,0.07792207792207792,1010
+Charles Leclerc + Alexander Albon + Arvid Lindblad,47,0.281431914893617,0.02127659574468085,1136
+Carlos Sainz + Pierre Gasly + Oscar Piastri,38,0.28135921052631574,0.7631578947368421,159
+Lewis Hamilton + Oscar Piastri + Arvid Lindblad,74,0.2809574324324325,0.28378378378378377,674
+Max Verstappen + Liam Lawson + Arvid Lindblad,72,0.28091875,0.3472222222222222,537
+Max Verstappen + Lance Stroll + Isack Hadjar,87,0.2807954022988506,0.28735632183908044,666
+Pierre Gasly + Lando Norris + Oliver Bearman,43,0.2806325581395349,0.6511627906976745,212
+Sergio Pérez + Charles Leclerc + Oliver Bearman,43,0.28037209302325583,0.023255813953488372,1128
+Pierre Gasly + George Russell + Oscar Piastri,59,0.27988813559322034,0.4576271186440678,378
+Sergio Pérez + Valtteri Bottas + Oscar Piastri,26,0.27978461538461535,0.5769230769230769,243
+Lewis Hamilton + Oscar Piastri + Oliver Bearman,74,0.27931081081081083,0.28378378378378377,674
+Max Verstappen + Liam Lawson + Oliver Bearman,72,0.27922638888888884,0.3472222222222222,537
+Charles Leclerc + Alexander Albon + Oliver Bearman,47,0.27883936170212764,0.02127659574468085,1136
+Nico Hülkenberg + Sergio Pérez + Arvid Lindblad,16,0.2779875,0.0,1166
+Valtteri Bottas + Alexander Albon + Oscar Piastri,30,0.27746166666666666,0.5,315
+Sergio Pérez + Lando Norris + Arvid Lindblad,39,0.2767794871794872,0.46153846153846156,365
+Lance Stroll + Charles Leclerc + Liam Lawson,47,0.27655744680851063,0.02127659574468085,1136
+Valtteri Bottas + George Russell + Liam Lawson,40,0.27633125,0.05,1051
+George Russell + Franco Colapinto + Gabriel Bortoleto,37,0.2756486486486487,0.2702702702702703,704
+Lando Norris + Alexander Albon + Arvid Lindblad,43,0.27543837209302324,0.4186046511627907,429
+Valtteri Bottas + Carlos Sainz + Liam Lawson,19,0.27534210526315794,0.21052631578947367,841
+Max Verstappen + Oscar Piastri + Franco Colapinto,84,0.2751660714285714,0.5714285714285714,253
+Valtteri Bottas + Charles Leclerc + Franco Colapinto,40,0.27500375,0.225,814
+Sergio Pérez + George Russell + Oscar Piastri,55,0.2748863636363636,0.3090909090909091,615
+Nico Hülkenberg + Alexander Albon + Arvid Lindblad,20,0.2748625,0.0,1166
+George Russell + Alexander Albon + Oscar Piastri,59,0.2740372881355932,0.288135593220339,663
+Sergio Pérez + Lando Norris + Oliver Bearman,39,0.2736551282051282,0.46153846153846156,365
+Carlos Sainz + Franco Colapinto + Gabriel Bortoleto,16,0.273578125,0.75,162
+Sergio Pérez + Carlos Sainz + Oscar Piastri,34,0.2734411764705882,0.5588235294117647,273
+Charles Leclerc + George Russell + Franco Colapinto,69,0.2731086956521739,0.15942028985507245,899
+Lando Norris + Alexander Albon + Oliver Bearman,43,0.27260465116279076,0.4186046511627907,429
+Max Verstappen + Oscar Piastri + Gabriel Bortoleto,85,0.2724564705882353,0.47058823529411764,357
+Carlos Sainz + George Russell + Liam Lawson,48,0.27241354166666665,0.125,922
+Carlos Sainz + Alexander Albon + Oscar Piastri,38,0.272275,0.5,315
+Fernando Alonso + Oscar Piastri + Franco Colapinto,34,0.2720514705882353,0.6764705882352942,201
+Max Verstappen + Charles Leclerc + Oscar Piastri,117,0.2718316239316239,0.3504273504273504,533
+Carlos Sainz + Charles Leclerc + Franco Colapinto,48,0.2713072916666667,0.2708333333333333,701
+Lewis Hamilton + Lance Stroll + Isack Hadjar,77,0.27118441558441553,0.07792207792207792,1010
+Nico Hülkenberg + Sergio Pérez + Oliver Bearman,16,0.270371875,0.0,1166
+Max Verstappen + Oliver Bearman + Arvid Lindblad,72,0.2703611111111111,0.3472222222222222,537
+Lance Stroll + Lando Norris + Liam Lawson,43,0.27011046511627906,0.4186046511627907,429
+Charles Leclerc + George Russell + Gabriel Bortoleto,70,0.26984785714285714,0.04285714285714286,1073
+Valtteri Bottas + Charles Leclerc + Gabriel Bortoleto,41,0.26939024390243904,0.024390243902439025,1123
+Max Verstappen + Lando Norris + Oscar Piastri,113,0.26921106194690264,0.5132743362831859,309
+Lewis Hamilton + Liam Lawson + Arvid Lindblad,62,0.2690024193548387,0.0967741935483871,956
+Nico Hülkenberg + Alexander Albon + Oliver Bearman,20,0.26877,0.0,1166
+Lando Norris + George Russell + Franco Colapinto,65,0.2686315384615385,0.4307692307692308,413
+Fernando Alonso + Charles Leclerc + Oscar Piastri,67,0.2677626865671642,0.23880597014925373,779
+Nico Hülkenberg + Max Verstappen + Oscar Piastri,90,0.2674916666666666,0.4444444444444444,391
+Valtteri Bottas + Lando Norris + Franco Colapinto,36,0.2671305555555556,0.7222222222222222,175
+Lewis Hamilton + Liam Lawson + Oliver Bearman,62,0.26703709677419357,0.0967741935483871,956
+Charles Leclerc + Lando Norris + George Russell,98,0.2668510204081633,0.21428571428571427,834
+Carlos Sainz + Charles Leclerc + Gabriel Bortoleto,49,0.2666857142857143,0.10204081632653061,951
+Fernando Alonso + Max Verstappen + Isack Hadjar,95,0.26587789473684215,0.2631578947368421,721
+Fernando Alonso + Oscar Piastri + Gabriel Bortoleto,35,0.26555999999999996,0.42857142857142855,414
+Valtteri Bottas + Charles Leclerc + Lando Norris,69,0.2653195652173913,0.2753623188405797,691
+Lando Norris + George Russell + Gabriel Bortoleto,66,0.2652409090909091,0.30303030303030304,628
+Nico Hülkenberg + George Russell + Franco Colapinto,42,0.26462976190476195,0.23809523809523808,782
+Carlos Sainz + Lando Norris + Franco Colapinto,44,0.26452954545454543,0.6818181818181818,193
+Lewis Hamilton + Oscar Piastri + Franco Colapinto,74,0.2644047297297297,0.3918918918918919,478
+Lewis Hamilton + Charles Leclerc + Oscar Piastri,107,0.26407757009345795,0.205607476635514,858
+Nico Hülkenberg + Charles Leclerc + George Russell,75,0.264064,0.04,1087
+Carlos Sainz + Charles Leclerc + Lando Norris,77,0.2640214285714285,0.2987012987012987,641
+Max Verstappen + Liam Lawson + Franco Colapinto,72,0.26390625,0.4583333333333333,372
+Pierre Gasly + George Russell + Liam Lawson,47,0.26384468085106383,0.2553191489361702,736
+Max Verstappen + Charles Leclerc + Liam Lawson,105,0.2637295238095238,0.24761904761904763,760
+Lewis Hamilton + Max Verstappen + Isack Hadjar,135,0.26351555555555556,0.22962962962962963,802
+Nico Hülkenberg + Lance Stroll + Liam Lawson,20,0.26340749999999996,0.0,1166
+Lance Stroll + Charles Leclerc + Arvid Lindblad,47,0.26297659574468085,0.02127659574468085,1136
+Fernando Alonso + Lando Norris + Oscar Piastri,63,0.26280396825396823,0.5238095238095238,300
+Pierre Gasly + Charles Leclerc + Franco Colapinto,47,0.2627148936170213,0.40425531914893614,452
+Lance Stroll + Franco Colapinto + Arvid Lindblad,14,0.26211071428571425,0.5714285714285714,253
+Lewis Hamilton + Oscar Piastri + Gabriel Bortoleto,75,0.26147733333333334,0.28,682
+Pierre Gasly + Alexander Albon + Oscar Piastri,37,0.2613864864864865,0.6756756756756757,202
+Sergio Pérez + Pierre Gasly + Oscar Piastri,33,0.2612681818181818,0.7575757575757576,160
+Valtteri Bottas + Lando Norris + Gabriel Bortoleto,37,0.26112297297297293,0.4864864864864865,339
+Max Verstappen + Liam Lawson + Gabriel Bortoleto,73,0.2609054794520548,0.3424657534246575,551
+Lewis Hamilton + Lando Norris + Oscar Piastri,103,0.26090145631067957,0.3786407766990291,493
+Max Verstappen + Lando Norris + Liam Lawson,101,0.2604767326732674,0.42574257425742573,417
+Lance Stroll + Charles Leclerc + Oliver Bearman,47,0.2603840425531915,0.02127659574468085,1136
+Valtteri Bottas + George Russell + Arvid Lindblad,40,0.26037375,0.05,1051
+Nico Hülkenberg + Valtteri Bottas + Charles Leclerc,46,0.26000978260869567,0.021739130434782608,1134
+Carlos Sainz + Lando Norris + Gabriel Bortoleto,45,0.2596477777777778,0.4888888888888889,338
+Nico Hülkenberg + George Russell + Gabriel Bortoleto,43,0.2595186046511628,0.046511627906976744,1062
+Nico Hülkenberg + Lando Norris + George Russell,71,0.2594556338028169,0.28169014084507044,677
+Lance Stroll + George Russell + Oscar Piastri,59,0.259335593220339,0.288135593220339,663
+Carlos Sainz + George Russell + Arvid Lindblad,48,0.259115625,0.125,922
+Nico Hülkenberg + Carlos Sainz + Charles Leclerc,54,0.25894537037037035,0.09259259259259259,964
+Pierre Gasly + Charles Leclerc + Lando Norris,76,0.25861184210526317,0.3815789473684211,490
+Pierre Gasly + Charles Leclerc + Gabriel Bortoleto,48,0.2581760416666667,0.22916666666666666,804
+Max Verstappen + Charles Leclerc + Arvid Lindblad,105,0.2576504761904762,0.24761904761904763,760
+Valtteri Bottas + George Russell + Oliver Bearman,40,0.2573275,0.05,1051
+Lewis Hamilton + Oliver Bearman + Arvid Lindblad,62,0.256741935483871,0.0967741935483871,956
+Lewis Hamilton + Nico Hülkenberg + Oscar Piastri,80,0.256578125,0.2625,725
+Carlos Sainz + George Russell + Oliver Bearman,48,0.2565770833333333,0.125,922
+George Russell + Alexander Albon + Liam Lawson,47,0.2565,0.0425531914893617,1074
+Max Verstappen + Charles Leclerc + Oliver Bearman,105,0.25649,0.24761904761904763,760
+Max Verstappen + George Russell + Oscar Piastri,117,0.2563606837606837,0.358974358974359,517
+Sergio Pérez + George Russell + Liam Lawson,43,0.25595465116279076,0.046511627906976744,1062
+Nico Hülkenberg + Max Verstappen + Liam Lawson,78,0.2559173076923077,0.32051282051282054,592
+Lewis Hamilton + Fernando Alonso + Isack Hadjar,85,0.2554164705882353,0.07058823529411765,1032
+Charles Leclerc + Alexander Albon + Franco Colapinto,47,0.2553702127659574,0.19148936170212766,872
+Lance Stroll + Lando Norris + Arvid Lindblad,43,0.25526627906976745,0.4186046511627907,429
+Fernando Alonso + Nico Hülkenberg + Oscar Piastri,40,0.25525125,0.375,500
+Max Verstappen + Franco Colapinto + Arvid Lindblad,72,0.2550409722222223,0.4583333333333333,372
+Pierre Gasly + Lando Norris + Franco Colapinto,43,0.25498023255813956,0.8372093023255814,123
+Sergio Pérez + Charles Leclerc + Franco Colapinto,43,0.2547197674418605,0.20930232558139536,849
+Fernando Alonso + Oliver Bearman + Arvid Lindblad,22,0.2546272727272727,0.0,1166
+Max Verstappen + Lando Norris + Arvid Lindblad,101,0.2541569306930693,0.42574257425742573,417
+Lewis Hamilton + Charles Leclerc + Liam Lawson,95,0.25414315789473685,0.07368421052631578,1024
+Charles Leclerc + Lando Norris + Alexander Albon,76,0.25406973684210526,0.25,745
+Sergio Pérez + Charles Leclerc + Lando Norris,72,0.2536090277777778,0.2638888888888889,717
+Lance Stroll + Oliver Bearman + Franco Colapinto,14,0.25340714285714283,0.5714285714285714,253
+Max Verstappen + Oliver Bearman + Franco Colapinto,72,0.2533486111111111,0.4583333333333333,372
+Valtteri Bottas + Pierre Gasly + Liam Lawson,18,0.2531305555555556,0.5555555555555556,274
+Carlos Sainz + Pierre Gasly + Liam Lawson,26,0.25303653846153845,0.5384615384615384,291
+Max Verstappen + Lando Norris + Oliver Bearman,101,0.25295049504950495,0.42574257425742573,417
+Lance Stroll + Lando Norris + Oliver Bearman,43,0.2524325581395349,0.4186046511627907,429
+Max Verstappen + Gabriel Bortoleto + Arvid Lindblad,73,0.2521616438356164,0.3424657534246575,551
+Nico Hülkenberg + Carlos Sainz + Franco Colapinto,21,0.2520333333333333,0.5714285714285714,253
+Nico Hülkenberg + Carlos Sainz + Lando Norris,50,0.251992,0.44,406
+Nico Hülkenberg + Valtteri Bottas + Lando Norris,42,0.2518333333333333,0.42857142857142855,414
+Max Verstappen + Carlos Sainz + Oscar Piastri,96,0.2517963541666666,0.4583333333333333,372
+Valtteri Bottas + Max Verstappen + Oscar Piastri,88,0.2517028409090909,0.45454545454545453,380
+Nico Hülkenberg + Valtteri Bottas + Franco Colapinto,13,0.2515461538461538,0.6153846153846154,225
+Fernando Alonso + Charles Leclerc + Liam Lawson,55,0.2514072727272727,0.01818181818181818,1155
+Nico Hülkenberg + Pierre Gasly + Charles Leclerc,53,0.25109245283018866,0.20754716981132076,853
+Charles Leclerc + Alexander Albon + Gabriel Bortoleto,48,0.250984375,0.020833333333333332,1144
+Sergio Pérez + Alexander Albon + Oscar Piastri,33,0.25080757575757573,0.45454545454545453,380
+Max Verstappen + Oliver Bearman + Gabriel Bortoleto,73,0.25049246575342465,0.3424657534246575,551
+Pierre Gasly + George Russell + Arvid Lindblad,47,0.25026382978723405,0.2553191489361702,736
+Pierre Gasly + Lando Norris + Gabriel Bortoleto,44,0.2502045454545455,0.6363636363636364,217
+Lewis Hamilton + Lando Norris + Liam Lawson,91,0.2501115384615385,0.26373626373626374,718
+Sergio Pérez + Charles Leclerc + Gabriel Bortoleto,44,0.24995,0.022727272727272728,1132
+Carlos Sainz + Lance Stroll + Oscar Piastri,38,0.24944868421052632,0.5,315
+Lewis Hamilton + Liam Lawson + Franco Colapinto,62,0.2492459677419355,0.22580645161290322,810
+Valtteri Bottas + Lance Stroll + Oscar Piastri,30,0.24854833333333337,0.5,315
+Nico Hülkenberg + Max Verstappen + Arvid Lindblad,78,0.24773397435897437,0.32051282051282054,592
+Pierre Gasly + George Russell + Oliver Bearman,47,0.2476712765957447,0.2553191489361702,736
+Lance Stroll + Gabriel Bortoleto + Arvid Lindblad,15,0.24762666666666663,0.0,1166
+Lewis Hamilton + Charles Leclerc + Arvid Lindblad,95,0.2474242105263158,0.07368421052631578,1024
+Max Verstappen + Pierre Gasly + Oscar Piastri,95,0.24734,0.5263157894736842,297
+Max Verstappen + Charles Leclerc + Lando Norris,134,0.24727835820895522,0.3283582089552239,577
+Lewis Hamilton + George Russell + Oscar Piastri,107,0.24716074766355137,0.21495327102803738,833
+Lando Norris + Alexander Albon + Franco Colapinto,43,0.24695232558139532,0.6046511627906976,230
+Pierre Gasly + Franco Colapinto + Gabriel Bortoleto,15,0.24680666666666667,1.2,56
+Max Verstappen + George Russell + Liam Lawson,105,0.2464904761904762,0.2571428571428571,730
+Nico Hülkenberg + Max Verstappen + Oliver Bearman,78,0.2461717948717949,0.32051282051282054,592
+Lewis Hamilton + Charles Leclerc + Oliver Bearman,95,0.24614157894736846,0.07368421052631578,1024
+Lewis Hamilton + Liam Lawson + Gabriel Bortoleto,63,0.24600158730158728,0.09523809523809523,961
+Max Verstappen + Charles Leclerc + Franco Colapinto,105,0.24598476190476196,0.3238095238095238,587
+Carlos Sainz + Charles Leclerc + George Russell,81,0.24571604938271602,0.08641975308641975,984
+Sergio Pérez + Lando Norris + Franco Colapinto,39,0.24537179487179492,0.6666666666666666,204
+Valtteri Bottas + Charles Leclerc + George Russell,73,0.24493698630136987,0.0410958904109589,1084
+Nico Hülkenberg + Charles Leclerc + Alexander Albon,53,0.24457924528301883,0.018867924528301886,1151
+Max Verstappen + Charles Leclerc + Gabriel Bortoleto,106,0.24408726415094342,0.24528301886792453,766
+Fernando Alonso + Lando Norris + Liam Lawson,51,0.24399901960784315,0.35294117647058826,523
+Max Verstappen + Alexander Albon + Oscar Piastri,95,0.2437063157894737,0.42105263157894735,427
+Nico Hülkenberg + Pierre Gasly + Lando Norris,49,0.2433561224489796,0.5714285714285714,253
+Nico Hülkenberg + Sergio Pérez + Charles Leclerc,49,0.2431275510204082,0.02040816326530612,1146
+Lewis Hamilton + Lando Norris + Arvid Lindblad,91,0.24309725274725275,0.26373626373626374,718
+George Russell + Alexander Albon + Arvid Lindblad,47,0.24291914893617017,0.0425531914893617,1074
+Sergio Pérez + Max Verstappen + Oscar Piastri,91,0.2428862637362637,0.43956043956043955,408
+Lance Stroll + Charles Leclerc + Lando Norris,76,0.24265657894736842,0.25,745
+Nico Hülkenberg + Carlos Sainz + Gabriel Bortoleto,22,0.2426159090909091,0.18181818181818182,881
+Lando Norris + Alexander Albon + Gabriel Bortoleto,44,0.2423590909090909,0.4090909090909091,449
+Max Verstappen + Lando Norris + Franco Colapinto,101,0.24202920792079208,0.504950495049505,314
+Lewis Hamilton + Lando Norris + Oliver Bearman,91,0.2417582417582418,0.26373626373626374,718
+Valtteri Bottas + Carlos Sainz + Arvid Lindblad,19,0.24174736842105263,0.21052631578947367,841
+Lewis Hamilton + Nico Hülkenberg + Liam Lawson,68,0.24137573529411765,0.08823529411764706,977
+Nico Hülkenberg + Max Verstappen + Charles Leclerc,111,0.24133963963963964,0.23423423423423423,793
+Sergio Pérez + George Russell + Arvid Lindblad,43,0.2411104651162791,0.046511627906976744,1062
+Fernando Alonso + George Russell + Oscar Piastri,67,0.24074626865671644,0.2537313432835821,742
+Carlos Sainz + Lando Norris + George Russell,77,0.24051363636363635,0.3116883116883117,611
+Max Verstappen + George Russell + Arvid Lindblad,105,0.24041142857142858,0.2571428571428571,730
+Sergio Pérez + Lando Norris + Gabriel Bortoleto,40,0.24035875,0.45,389
+Pierre Gasly + Charles Leclerc + George Russell,80,0.24034812499999997,0.1625,895
+George Russell + Alexander Albon + Oliver Bearman,47,0.2403265957446808,0.0425531914893617,1074
+Max Verstappen + Lando Norris + Gabriel Bortoleto,102,0.2400960784313725,0.4215686274509804,426
+Lewis Hamilton + Carlos Sainz + Oscar Piastri,86,0.23981918604651165,0.29069767441860467,657
+Fernando Alonso + Charles Leclerc + Arvid Lindblad,55,0.23980181818181814,0.01818181818181818,1155
+Carlos Sainz + Alexander Albon + Liam Lawson,26,0.23975961538461538,0.15384615384615385,901
+Lance Stroll + Oliver Bearman + Gabriel Bortoleto,15,0.23950333333333332,0.0,1166
+Max Verstappen + George Russell + Oliver Bearman,105,0.23925095238095237,0.2571428571428571,730
+Valtteri Bottas + Lando Norris + George Russell,69,0.239086231884058,0.2898550724637681,660
+Lewis Hamilton + Franco Colapinto + Arvid Lindblad,62,0.23895080645161287,0.22580645161290322,810
+Max Verstappen + Carlos Sainz + Liam Lawson,84,0.23880654761904763,0.34523809523809523,543
+Lewis Hamilton + Charles Leclerc + Lando Norris,124,0.2386072580645161,0.20161290322580644,863
+Lewis Hamilton + Valtteri Bottas + Oscar Piastri,78,0.2384852564102564,0.2692307692307692,707
+Sergio Pérez + George Russell + Oliver Bearman,43,0.23827674418604655,0.046511627906976744,1062
+Lance Stroll + George Russell + Liam Lawson,47,0.2380446808510638,0.0425531914893617,1074
+Lance Stroll + Pierre Gasly + Oscar Piastri,37,0.23794324324324326,0.6756756756756757,202
+Fernando Alonso + Charles Leclerc + Oliver Bearman,55,0.2375863636363636,0.01818181818181818,1155
+Nico Hülkenberg + Max Verstappen + Lando Norris,107,0.23743224299065424,0.40186915887850466,456
+Valtteri Bottas + Max Verstappen + Liam Lawson,76,0.2373309210526316,0.32894736842105265,570
+Max Verstappen + Charles Leclerc + George Russell,138,0.2370192028985507,0.2028985507246377,860
+Lewis Hamilton + Oliver Bearman + Franco Colapinto,62,0.2369854838709677,0.22580645161290322,810
+Lance Stroll + Charles Leclerc + Franco Colapinto,47,0.23691489361702125,0.19148936170212766,872
+Nico Hülkenberg + Valtteri Bottas + Gabriel Bortoleto,14,0.23678214285714286,0.0,1166
+Nico Hülkenberg + Lando Norris + Alexander Albon,49,0.2363112244897959,0.3673469387755102,506
+Charles Leclerc + George Russell + Alexander Albon,80,0.236033125,0.0375,1095
+Lewis Hamilton + Gabriel Bortoleto + Arvid Lindblad,63,0.23586984126984126,0.09523809523809523,961
+Sergio Pérez + Carlos Sainz + Liam Lawson,22,0.23565,0.18181818181818182,881
+Max Verstappen + Franco Colapinto + Gabriel Bortoleto,73,0.2353821917808219,0.4520547945205479,387
+Valtteri Bottas + Carlos Sainz + Oliver Bearman,19,0.23533421052631576,0.21052631578947367,841
+Lewis Hamilton + George Russell + Liam Lawson,95,0.2350894736842105,0.08421052631578947,989
+Pierre Gasly + Lando Norris + George Russell,76,0.23479473684210525,0.39473684210526316,474
+Lewis Hamilton + Pierre Gasly + Oscar Piastri,85,0.23469764705882354,0.36470588235294116,510
+Sergio Pérez + Charles Leclerc + George Russell,76,0.23464736842105263,0.039473684210526314,1088
+Max Verstappen + Lance Stroll + Oscar Piastri,95,0.23457578947368424,0.42105263157894735,427
+Lewis Hamilton + Charles Leclerc + Franco Colapinto,95,0.2345305263157895,0.15789473684210525,900
+Nico Hülkenberg + Sergio Pérez + Lando Norris,45,0.23399555555555554,0.4,457
+Valtteri Bottas + Alexander Albon + Liam Lawson,18,0.23395277777777773,0.0,1166
+Lewis Hamilton + Oliver Bearman + Gabriel Bortoleto,63,0.23393571428571427,0.09523809523809523,961
+Lewis Hamilton + Max Verstappen + Oscar Piastri,143,0.2337769230769231,0.32167832167832167,591
+Max Verstappen + Lando Norris + George Russell,134,0.23377014925373132,0.3358208955223881,558
+Carlos Sainz + George Russell + Franco Colapinto,48,0.233596875,0.2916666666666667,653
+Max Verstappen + Pierre Gasly + Liam Lawson,83,0.23354939759036142,0.42168674698795183,423
+Fernando Alonso + Liam Lawson + Franco Colapinto,22,0.2335022727272727,0.36363636363636365,511
+Lance Stroll + Charles Leclerc + Gabriel Bortoleto,48,0.2329135416666667,0.020833333333333332,1144
+Lewis Hamilton + Charles Leclerc + Gabriel Bortoleto,96,0.2325546875,0.07291666666666667,1028
+Nico Hülkenberg + Max Verstappen + Franco Colapinto,78,0.23203012820512822,0.4230769230769231,422
+Lewis Hamilton + Nico Hülkenberg + Arvid Lindblad,68,0.2319889705882353,0.08823529411764706,977
+Valtteri Bottas + Carlos Sainz + Charles Leclerc,52,0.23189711538461533,0.09615384615384616,959
+Nico Hülkenberg + Lance Stroll + Arvid Lindblad,20,0.23149250000000002,0.0,1166
+Fernando Alonso + Lando Norris + Arvid Lindblad,51,0.2314833333333333,0.35294117647058826,523
+Max Verstappen + Carlos Sainz + Arvid Lindblad,84,0.23120773809523806,0.34523809523809523,543
+Nico Hülkenberg + Pierre Gasly + Franco Colapinto,20,0.23087749999999996,0.9,109
+Lewis Hamilton + Alexander Albon + Oscar Piastri,85,0.23063647058823525,0.24705882352941178,764
+Lando Norris + George Russell + Alexander Albon,76,0.23025263157894738,0.2631578947368421,721
+Lewis Hamilton + Nico Hülkenberg + Oliver Bearman,68,0.23019705882352942,0.08823529411764706,977
+Lewis Hamilton + Nico Hülkenberg + Charles Leclerc,101,0.2301059405940594,0.06930693069306931,1036
+Max Verstappen + Carlos Sainz + Charles Leclerc,117,0.2298025641025641,0.2564102564102564,734
+Max Verstappen + Carlos Sainz + Oliver Bearman,84,0.22975714285714285,0.34523809523809523,543
+Valtteri Bottas + George Russell + Franco Colapinto,40,0.22975125000000002,0.25,745
+Carlos Sainz + George Russell + Gabriel Bortoleto,49,0.22974489795918365,0.12244897959183673,929
+Nico Hülkenberg + Max Verstappen + Gabriel Bortoleto,79,0.22966075949367087,0.31645569620253167,601
+Lewis Hamilton + Lando Norris + Franco Colapinto,91,0.2296368131868132,0.3516483516483517,529
+Fernando Alonso + Charles Leclerc + Lando Norris,84,0.22941785714285715,0.2261904761904762,809
+Max Verstappen + Alexander Albon + Liam Lawson,83,0.22939036144578312,0.30120481927710846,633
+Fernando Alonso + Lando Norris + Oliver Bearman,51,0.22909411764705884,0.35294117647058826,523
+Lewis Hamilton + Sergio Pérez + Oscar Piastri,81,0.22906975308641978,0.25925925925925924,728
+Valtteri Bottas + Max Verstappen + Arvid Lindblad,76,0.22893223684210529,0.32894736842105265,570
+Max Verstappen + George Russell + Franco Colapinto,105,0.22874571428571425,0.3333333333333333,559
+Lance Stroll + Alexander Albon + Oscar Piastri,37,0.2286135135135135,0.40540540540540543,451
+Carlos Sainz + Pierre Gasly + Arvid Lindblad,26,0.22848653846153846,0.5384615384615384,291
+Sergio Pérez + Lando Norris + George Russell,72,0.22846875,0.2777777777777778,683
+Lewis Hamilton + George Russell + Arvid Lindblad,95,0.22837052631578944,0.08421052631578947,989
+Nico Hülkenberg + Lance Stroll + Charles Leclerc,53,0.2282132075471698,0.018867924528301886,1151
+Valtteri Bottas + Max Verstappen + Charles Leclerc,109,0.22811284403669724,0.23853211009174313,780
+Lewis Hamilton + Charles Leclerc + George Russell,128,0.227817578125,0.0703125,1034
+Sergio Pérez + Max Verstappen + Liam Lawson,79,0.22772088607594934,0.31645569620253167,601
+Lewis Hamilton + Lando Norris + Gabriel Bortoleto,92,0.2276282608695652,0.2608695652173913,726
+Valtteri Bottas + Max Verstappen + Oliver Bearman,76,0.22732894736842105,0.32894736842105265,570
+Carlos Sainz + Pierre Gasly + Charles Leclerc,59,0.22722203389830511,0.2542372881355932,741
+Lewis Hamilton + George Russell + Oliver Bearman,95,0.2270878947368421,0.08421052631578947,989
+Max Verstappen + George Russell + Gabriel Bortoleto,106,0.22701084905660376,0.25471698113207547,740
+Lance Stroll + Lando Norris + Franco Colapinto,43,0.22678023255813956,0.6046511627906976,230
+Max Verstappen + Pierre Gasly + Charles Leclerc,116,0.22596336206896553,0.3103448275862069,613
+Max Verstappen + Pierre Gasly + Arvid Lindblad,83,0.2258590361445783,0.42168674698795183,423
+Sergio Pérez + Valtteri Bottas + Liam Lawson,14,0.2258357142857143,0.0,1166
+Max Verstappen + Carlos Sainz + Lando Norris,113,0.22569424778761057,0.415929203539823,441
+Nico Hülkenberg + Carlos Sainz + George Russell,54,0.225425,0.1111111111111111,941
+Nico Hülkenberg + Lance Stroll + Oliver Bearman,20,0.2254,0.0,1166
+Lewis Hamilton + Nico Hülkenberg + Lando Norris,97,0.2253324742268041,0.24742268041237114,763
+Fernando Alonso + Liam Lawson + Gabriel Bortoleto,23,0.2253,0.0,1166
+Valtteri Bottas + George Russell + Gabriel Bortoleto,41,0.2252414634146341,0.04878048780487805,1057
+Lance Stroll + Charles Leclerc + George Russell,80,0.225190625,0.0375,1095
+Nico Hülkenberg + Max Verstappen + George Russell,111,0.22503243243243246,0.24324324324324326,771
+Sergio Pérez + Lance Stroll + Oscar Piastri,33,0.22452272727272726,0.45454545454545453,380
+Lance Stroll + George Russell + Arvid Lindblad,47,0.22446382978723403,0.0425531914893617,1074
+Fernando Alonso + Max Verstappen + Oscar Piastri,103,0.22440679611650485,0.3883495145631068,481
+Max Verstappen + Pierre Gasly + Oliver Bearman,83,0.2243909638554217,0.42168674698795183,423
+Pierre Gasly + George Russell + Franco Colapinto,47,0.22420212765957448,0.425531914893617,420
+Fernando Alonso + Carlos Sainz + Oscar Piastri,46,0.2240923913043478,0.41304347826086957,444
+Lewis Hamilton + Lando Norris + George Russell,124,0.22400967741935482,0.20967741935483872,847
+Carlos Sainz + Pierre Gasly + Oliver Bearman,26,0.2238,0.5384615384615384,291
+Lewis Hamilton + Max Verstappen + Liam Lawson,131,0.2237969465648855,0.2366412213740458,784
+Alexander Albon + Franco Colapinto + Gabriel Bortoleto,15,0.22379333333333334,0.5333333333333333,295
+Valtteri Bottas + Max Verstappen + Lando Norris,105,0.22362714285714286,0.4095238095238095,447
+Valtteri Bottas + Pierre Gasly + Charles Leclerc,51,0.22320588235294117,0.21568627450980393,831
+Lewis Hamilton + Carlos Sainz + Liam Lawson,74,0.22313175675675676,0.13513513513513514,912
+Max Verstappen + Charles Leclerc + Alexander Albon,116,0.2229875,0.22413793103448276,817
+Lance Stroll + Lando Norris + Gabriel Bortoleto,44,0.22264545454545456,0.4090909090909091,449
+Valtteri Bottas + Carlos Sainz + Lando Norris,48,0.2224,0.4583333333333333,372
+Pierre Gasly + Alexander Albon + Liam Lawson,25,0.22234399999999996,0.4,457
+Nico Hülkenberg + Pierre Gasly + Gabriel Bortoleto,21,0.22201904761904762,0.47619047619047616,346
+Lance Stroll + George Russell + Oliver Bearman,47,0.22187127659574465,0.0425531914893617,1074
+Max Verstappen + Alexander Albon + Arvid Lindblad,83,0.2217,0.30120481927710846,633
+Max Verstappen + Pierre Gasly + Lando Norris,112,0.22168125,0.4732142857142857,356
+Sergio Pérez + Max Verstappen + Charles Leclerc,112,0.22158125,0.23214285714285715,800
+Carlos Sainz + Charles Leclerc + Alexander Albon,59,0.22137118644067796,0.0847457627118644,987
+Nico Hülkenberg + Valtteri Bottas + George Russell,46,0.22065978260869565,0.043478260869565216,1068
+Pierre Gasly + George Russell + Gabriel Bortoleto,48,0.220465625,0.25,745
+Lewis Hamilton + Lance Stroll + Oscar Piastri,85,0.22043176470588233,0.24705882352941178,764
+Lewis Hamilton + Max Verstappen + Charles Leclerc,164,0.2203935975609756,0.1951219512195122,869
+Max Verstappen + Alexander Albon + Oliver Bearman,83,0.22023192771084338,0.30120481927710846,633
+Sergio Pérez + Max Verstappen + Arvid Lindblad,79,0.21964113924050635,0.31645569620253167,601
+Lewis Hamilton + Valtteri Bottas + Liam Lawson,66,0.2195325757575757,0.09090909090909091,965
+Max Verstappen + Lance Stroll + Liam Lawson,83,0.21893975903614454,0.30120481927710846,633
+Lewis Hamilton + Max Verstappen + Arvid Lindblad,131,0.21892442748091603,0.2366412213740458,784
+Lance Stroll + Lando Norris + George Russell,76,0.21883947368421056,0.2631578947368421,721
+Nico Hülkenberg + Lance Stroll + Lando Norris,49,0.2186091836734694,0.3673469387755102,506
+Max Verstappen + Lando Norris + Alexander Albon,112,0.21859910714285716,0.38392857142857145,484
+Carlos Sainz + Pierre Gasly + Lando Norris,55,0.21859363636363632,0.5818181818181818,242
+Fernando Alonso + George Russell + Liam Lawson,55,0.21849636363636363,0.03636363636363636,1099
+Sergio Pérez + Carlos Sainz + Charles Leclerc,55,0.21838999999999997,0.09090909090909091,965
+Lewis Hamilton + Carlos Sainz + Charles Leclerc,107,0.2181205607476635,0.102803738317757,950
+Sergio Pérez + Max Verstappen + Oliver Bearman,79,0.2180987341772152,0.31645569620253167,601
+Fernando Alonso + Valtteri Bottas + Oscar Piastri,38,0.21804342105263158,0.39473684210526316,474
+Lewis Hamilton + Max Verstappen + Oliver Bearman,131,0.21799427480916028,0.2366412213740458,784
+Fernando Alonso + Nico Hülkenberg + Liam Lawson,28,0.2177625,0.0,1166
+Valtteri Bottas + Pierre Gasly + Arvid Lindblad,18,0.21766944444444444,0.5555555555555556,274
+Fernando Alonso + Charles Leclerc + Franco Colapinto,55,0.21753090909090905,0.16363636363636364,894
+Lewis Hamilton + Max Verstappen + Lando Norris,160,0.217256875,0.30625,623
+Sergio Pérez + Max Verstappen + Lando Norris,108,0.21697824074074074,0.39814814814814814,471
+Lewis Hamilton + Pierre Gasly + Liam Lawson,73,0.21693972602739722,0.2191780821917808,823
+Nico Hülkenberg + Pierre Gasly + George Russell,53,0.2169396226415094,0.22641509433962265,807
+George Russell + Alexander Albon + Franco Colapinto,47,0.21685744680851066,0.2127659574468085,837
+Max Verstappen + Carlos Sainz + Franco Colapinto,84,0.21662559523809527,0.44047619047619047,403
+Valtteri Bottas + Charles Leclerc + Alexander Albon,51,0.21643725490196075,0.0196078431372549,1147
+Lewis Hamilton + Franco Colapinto + Gabriel Bortoleto,63,0.2164269841269841,0.2222222222222222,819
+Max Verstappen + Lance Stroll + Charles Leclerc,116,0.21550991379310344,0.22413793103448276,817
+Lewis Hamilton + George Russell + Franco Colapinto,95,0.2154768421052632,0.16842105263157894,892
+Lewis Hamilton + Valtteri Bottas + Charles Leclerc,99,0.21531616161616163,0.0707070707070707,1030
+Carlos Sainz + Alexander Albon + Arvid Lindblad,26,0.2152096153846154,0.15384615384615385,901
+Sergio Pérez + Pierre Gasly + Liam Lawson,21,0.21472142857142854,0.47619047619047616,346
+Max Verstappen + Carlos Sainz + Gabriel Bortoleto,85,0.21460470588235295,0.3411764705882353,557
+Lewis Hamilton + Carlos Sainz + Arvid Lindblad,74,0.21450608108108107,0.13513513513513514,912
+Fernando Alonso + Charles Leclerc + Gabriel Bortoleto,56,0.21444732142857142,0.017857142857142856,1158
+Max Verstappen + Carlos Sainz + George Russell,117,0.21433162393162392,0.26495726495726496,716
+Fernando Alonso + Charles Leclerc + George Russell,88,0.2141414772727273,0.03409090909090909,1104
+Fernando Alonso + Pierre Gasly + Oscar Piastri,45,0.2140688888888889,0.5555555555555556,274
+Lewis Hamilton + Nico Hülkenberg + Franco Colapinto,68,0.21397573529411765,0.20588235294117646,857
+Lewis Hamilton + Pierre Gasly + Charles Leclerc,106,0.21380896226415094,0.16037735849056603,896
+Lewis Hamilton + George Russell + Gabriel Bortoleto,96,0.2136994791666667,0.08333333333333333,992
+Nico Hülkenberg + Alexander Albon + Franco Colapinto,20,0.21361750000000002,0.4,457
+Pierre Gasly + Charles Leclerc + Alexander Albon,58,0.21354741379310344,0.1896551724137931,879
+George Russell + Alexander Albon + Gabriel Bortoleto,48,0.2132739583333333,0.041666666666666664,1082
+Lewis Hamilton + Carlos Sainz + Lando Norris,103,0.21315970873786405,0.27184466019417475,696
+Lewis Hamilton + Carlos Sainz + Oliver Bearman,74,0.21285945945945947,0.13513513513513514,912
+Nico Hülkenberg + Max Verstappen + Carlos Sainz,90,0.21285388888888887,0.32222222222222224,590
+Valtteri Bottas + Max Verstappen + Franco Colapinto,76,0.21281513157894738,0.4342105263157895,410
+Valtteri Bottas + Pierre Gasly + Lando Norris,47,0.21276702127659575,0.5957446808510638,236
+Sergio Pérez + George Russell + Franco Colapinto,43,0.21262441860465114,0.23255813953488372,799
+Sergio Pérez + Valtteri Bottas + Charles Leclerc,47,0.2125287234042553,0.02127659574468085,1136
+Carlos Sainz + Lando Norris + Alexander Albon,55,0.21231727272727274,0.4,457
+Lewis Hamilton + Alexander Albon + Liam Lawson,73,0.21221095890410957,0.0821917808219178,995
+Lewis Hamilton + Nico Hülkenberg + George Russell,101,0.2121841584158416,0.07920792079207921,1008
+Fernando Alonso + Nico Hülkenberg + Charles Leclerc,61,0.21187704918032788,0.01639344262295082,1162
+Lewis Hamilton + Nico Hülkenberg + Gabriel Bortoleto,69,0.2115246376811594,0.08695652173913043,980
+Valtteri Bottas + Max Verstappen + George Russell,109,0.21150642201834863,0.24770642201834864,758
+Max Verstappen + Lance Stroll + Arvid Lindblad,83,0.21124939759036146,0.30120481927710846,633
+Max Verstappen + Pierre Gasly + Franco Colapinto,83,0.2111012048192771,0.5180722891566265,308
+Valtteri Bottas + Pierre Gasly + Oliver Bearman,18,0.2109,0.5555555555555556,274
+Max Verstappen + Lance Stroll + Lando Norris,112,0.2108544642857143,0.38392857142857145,484
+Valtteri Bottas + Max Verstappen + Gabriel Bortoleto,77,0.21063376623376626,0.3246753246753247,585
+Lewis Hamilton + Charles Leclerc + Alexander Albon,106,0.21055235849056603,0.0660377358490566,1040
+Carlos Sainz + Alexander Albon + Oliver Bearman,26,0.21052307692307695,0.15384615384615385,901
+Nico Hülkenberg + George Russell + Alexander Albon,53,0.2104264150943396,0.03773584905660377,1093
+Lewis Hamilton + Fernando Alonso + Oscar Piastri,93,0.21038602150537636,0.22580645161290322,810
+Max Verstappen + Pierre Gasly + George Russell,116,0.21035905172413796,0.31896551724137934,596
+Sergio Pérez + Pierre Gasly + Charles Leclerc,54,0.20993148148148147,0.2037037037037037,859
+Lewis Hamilton + Valtteri Bottas + Arvid Lindblad,66,0.2098613636363636,0.09090909090909091,965
+Lewis Hamilton + Valtteri Bottas + Lando Norris,95,0.20981947368421053,0.25263157894736843,743
+Max Verstappen + Lance Stroll + Oliver Bearman,83,0.20978132530120483,0.30120481927710846,633
+Sergio Pérez + Franco Colapinto + Gabriel Bortoleto,11,0.2097681818181818,0.7272727272727273,172
+Lewis Hamilton + Max Verstappen + Franco Colapinto,131,0.20957404580152675,0.29770992366412213,642
+Lewis Hamilton + Max Verstappen + George Russell,164,0.2093564024390244,0.20121951219512196,864
+Lewis Hamilton + Sergio Pérez + Liam Lawson,69,0.2093036231884058,0.08695652173913043,980
+Max Verstappen + Pierre Gasly + Gabriel Bortoleto,84,0.20912202380952385,0.4166666666666667,438
+Nico Hülkenberg + Valtteri Bottas + Max Verstappen,82,0.20895426829268293,0.3048780487804878,626
+Sergio Pérez + George Russell + Gabriel Bortoleto,44,0.2088113636363636,0.045454545454545456,1066
+Fernando Alonso + Max Verstappen + Liam Lawson,91,0.2088043956043956,0.27472527472527475,693
+Lewis Hamilton + Pierre Gasly + Lando Norris,102,0.20863039215686277,0.3333333333333333,559
+Lewis Hamilton + Sergio Pérez + Charles Leclerc,102,0.20852058823529415,0.06862745098039216,1038
+Sergio Pérez + Carlos Sainz + Lando Norris,51,0.2083921568627451,0.43137254901960786,412
+Lewis Hamilton + Max Verstappen + Gabriel Bortoleto,132,0.20832613636363634,0.23484848484848486,792
+Fernando Alonso + Max Verstappen + Charles Leclerc,124,0.2082931451612903,0.20967741935483872,847
+Lewis Hamilton + Pierre Gasly + Arvid Lindblad,73,0.20819589041095887,0.2191780821917808,823
+Lewis Hamilton + Valtteri Bottas + Oliver Bearman,66,0.20801515151515151,0.09090909090909091,965
+Fernando Alonso + Lando Norris + George Russell,84,0.20786904761904762,0.23809523809523808,782
+Nico Hülkenberg + Max Verstappen + Pierre Gasly,89,0.20765955056179777,0.39325842696629215,477
+Fernando Alonso + Lando Norris + Franco Colapinto,51,0.20746568627450984,0.5098039215686274,310
+Lewis Hamilton + Nico Hülkenberg + Max Verstappen,137,0.2074051094890511,0.22627737226277372,808
+Max Verstappen + George Russell + Alexander Albon,116,0.2073831896551724,0.23275862068965517,797
+Max Verstappen + Alexander Albon + Franco Colapinto,83,0.20694216867469878,0.39759036144578314,472
+Fernando Alonso + George Russell + Arvid Lindblad,55,0.2068909090909091,0.03636363636363636,1099
+Carlos Sainz + Lance Stroll + Charles Leclerc,59,0.2066694915254237,0.0847457627118644,987
+Sergio Pérez + Carlos Sainz + Arvid Lindblad,22,0.2066363636363636,0.18181818181818182,881
+Lewis Hamilton + Pierre Gasly + Oliver Bearman,73,0.2065267123287671,0.2191780821917808,823
+Carlos Sainz + Lance Stroll + Liam Lawson,26,0.20639807692307696,0.15384615384615385,901
+Fernando Alonso + Alexander Albon + Oscar Piastri,45,0.20639777777777782,0.3333333333333333,559
+Nico Hülkenberg + Sergio Pérez + George Russell,49,0.20618673469387758,0.04081632653061224,1086
+Nico Hülkenberg + Alexander Albon + Gabriel Bortoleto,21,0.2055809523809524,0.0,1166
+Valtteri Bottas + Lando Norris + Alexander Albon,47,0.20542234042553192,0.3829787234042553,486
+Sergio Pérez + Max Verstappen + George Russell,112,0.2054196428571429,0.24107142857142858,778
+Lewis Hamilton + Lando Norris + Alexander Albon,102,0.20524607843137255,0.23529411764705882,787
+Max Verstappen + Alexander Albon + Gabriel Bortoleto,84,0.2050125,0.2976190476190476,643
+Fernando Alonso + George Russell + Oliver Bearman,55,0.20467545454545452,0.03636363636363636,1099
+Fernando Alonso + Franco Colapinto + Arvid Lindblad,22,0.20448863636363634,0.36363636363636365,511
+Fernando Alonso + Lando Norris + Gabriel Bortoleto,52,0.20433846153846155,0.34615384615384615,542
+Sergio Pérez + Max Verstappen + Franco Colapinto,79,0.20413607594936706,0.4177215189873418,437
+Nico Hülkenberg + Max Verstappen + Alexander Albon,89,0.2037808988764045,0.2808988764044944,680
+Pierre Gasly + Lando Norris + Alexander Albon,54,0.20374629629629631,0.5185185185185185,305
+Fernando Alonso + Max Verstappen + Lando Norris,120,0.20370749999999999,0.35833333333333334,519
+Sergio Pérez + Charles Leclerc + Alexander Albon,54,0.20353888888888888,0.018518518518518517,1153
+Lewis Hamilton + Alexander Albon + Arvid Lindblad,73,0.20346712328767125,0.0821917808219178,995
+Lewis Hamilton + Sergio Pérez + Lando Norris,98,0.20291479591836734,0.24489795918367346,769
+Fernando Alonso + Nico Hülkenberg + Lando Norris,57,0.20247456140350878,0.3157894736842105,605
+Lewis Hamilton + Lance Stroll + Charles Leclerc,106,0.20236933962264153,0.0660377358490566,1040
+Sergio Pérez + Max Verstappen + Gabriel Bortoleto,80,0.202145,0.3125,607
+Lewis Hamilton + Alexander Albon + Oliver Bearman,73,0.20179794520547945,0.0821917808219178,995
+Fernando Alonso + Max Verstappen + Arvid Lindblad,91,0.2017901098901099,0.27472527472527475,693
+Nico Hülkenberg + Sergio Pérez + Franco Colapinto,16,0.20143125,0.5,315
+Lewis Hamilton + Carlos Sainz + George Russell,107,0.201203738317757,0.11214953271028037,940
+Sergio Pérez + Carlos Sainz + Oliver Bearman,22,0.20109772727272726,0.18181818181818182,881
+Nico Hülkenberg + Sergio Pérez + Max Verstappen,85,0.20102411764705883,0.29411764705882354,647
+Fernando Alonso + Sergio Pérez + Oscar Piastri,41,0.2009378048780488,0.36585365853658536,509
+Fernando Alonso + Max Verstappen + Oliver Bearman,91,0.20045109890109888,0.27472527472527475,693
+Lewis Hamilton + Lance Stroll + Liam Lawson,73,0.20032876712328765,0.0821917808219178,995
+Sergio Pérez + Valtteri Bottas + Lando Norris,43,0.20012558139534886,0.4186046511627907,429
+Lewis Hamilton + Sergio Pérez + Arvid Lindblad,69,0.20005289855072464,0.08695652173913043,980
+Max Verstappen + Lance Stroll + George Russell,116,0.19990560344827585,0.23275862068965517,797
+Valtteri Bottas + Lance Stroll + Charles Leclerc,51,0.19942941176470588,0.0196078431372549,1147
+Lewis Hamilton + Max Verstappen + Carlos Sainz,143,0.19938951048951048,0.24475524475524477,770
+Sergio Pérez + Pierre Gasly + Lando Norris,50,0.199057,0.56,271
+Fernando Alonso + Oliver Bearman + Franco Colapinto,22,0.19895,0.36363636363636365,511
+Lance Stroll + Pierre Gasly + Charles Leclerc,58,0.19859224137931034,0.1896551724137931,879
+Valtteri Bottas + Alexander Albon + Arvid Lindblad,18,0.1984916666666667,0.0,1166
+Lance Stroll + George Russell + Franco Colapinto,47,0.19840212765957443,0.2127659574468085,837
+Lewis Hamilton + Sergio Pérez + Oliver Bearman,69,0.1982869565217391,0.08695652173913043,980
+Sergio Pérez + Alexander Albon + Liam Lawson,21,0.1982833333333333,0.0,1166
+Lewis Hamilton + Carlos Sainz + Franco Colapinto,74,0.19795337837837837,0.24324324324324326,771
+Fernando Alonso + Gabriel Bortoleto + Arvid Lindblad,23,0.19754782608695654,0.0,1166
+Valtteri Bottas + Carlos Sainz + George Russell,52,0.1970875,0.11538461538461539,937
+Lewis Hamilton + Valtteri Bottas + George Russell,99,0.19703232323232323,0.08080808080808081,1005
+Pierre Gasly + Alexander Albon + Arvid Lindblad,25,0.196812,0.4,457
+Lewis Hamilton + Lance Stroll + Lando Norris,102,0.1967421568627451,0.23529411764705882,787
+Lewis Hamilton + Pierre Gasly + George Russell,106,0.1967325471698113,0.16981132075471697,891
+Carlos Sainz + Lance Stroll + Lando Norris,55,0.19654636363636363,0.4,457
+Carlos Sainz + Pierre Gasly + George Russell,59,0.19654237288135593,0.2711864406779661,698
+Max Verstappen + Lance Stroll + Franco Colapinto,83,0.19649156626506026,0.39759036144578314,472
+Lewis Hamilton + Valtteri Bottas + Max Verstappen,135,0.19622296296296296,0.22962962962962963,802
+Lewis Hamilton + Max Verstappen + Pierre Gasly,142,0.19603908450704224,0.2887323943661972,662
+Lewis Hamilton + Carlos Sainz + Gabriel Bortoleto,75,0.195912,0.13333333333333333,915
+Valtteri Bottas + Max Verstappen + Carlos Sainz,88,0.19582329545454544,0.32954545454545453,568
+Max Verstappen + Carlos Sainz + Pierre Gasly,95,0.19557789473684212,0.4105263157894737,446
+Lewis Hamilton + Fernando Alonso + Charles Leclerc,114,0.19544166666666668,0.06140350877192982,1044
+Lance Stroll + George Russell + Gabriel Bortoleto,48,0.195203125,0.041666666666666664,1082
+Lewis Hamilton + Nico Hülkenberg + Carlos Sainz,80,0.19511062499999998,0.125,922
+Fernando Alonso + Nico Hülkenberg + Arvid Lindblad,28,0.19496607142857142,0.0,1166
+Max Verstappen + Lance Stroll + Gabriel Bortoleto,84,0.19468630952380953,0.2976190476190476,643
+Fernando Alonso + Carlos Sainz + Charles Leclerc,67,0.1943686567164179,0.07462686567164178,1020
+Nico Hülkenberg + Lance Stroll + George Russell,53,0.19406037735849055,0.03773584905660377,1093
+Nico Hülkenberg + Max Verstappen + Lance Stroll,89,0.19403483146067416,0.2808988764044944,680
+Fernando Alonso + Max Verstappen + George Russell,124,0.19369556451612902,0.21774193548387097,829
+Lewis Hamilton + Max Verstappen + Alexander Albon,142,0.1936080985915493,0.21830985915492956,826
+Lewis Hamilton + George Russell + Alexander Albon,106,0.19347594339622642,0.07547169811320754,1016
+Lance Stroll + Charles Leclerc + Alexander Albon,58,0.1926405172413793,0.017241379310344827,1159
+Fernando Alonso + Oliver Bearman + Gabriel Bortoleto,23,0.19225,0.0,1166
+Nico Hülkenberg + Sergio Pérez + Gabriel Bortoleto,17,0.19222058823529412,0.0,1166
+Sergio Pérez + Lando Norris + Alexander Albon,50,0.19215300000000002,0.36,515
+Max Verstappen + Carlos Sainz + Alexander Albon,95,0.19194421052631577,0.30526315789473685,624
+Pierre Gasly + Alexander Albon + Oliver Bearman,25,0.191938,0.4,457
+Valtteri Bottas + Alexander Albon + Oliver Bearman,18,0.1917222222222222,0.0,1166
+Lewis Hamilton + Sergio Pérez + Max Verstappen,138,0.19161521739130435,0.2246376811594203,816
+Lewis Hamilton + Lance Stroll + Arvid Lindblad,73,0.1915849315068493,0.0821917808219178,995
+Lewis Hamilton + Pierre Gasly + Franco Colapinto,73,0.19141643835616437,0.3287671232876712,576
+Lewis Hamilton + Valtteri Bottas + Franco Colapinto,66,0.19130227272727274,0.21212121212121213,839
+Lewis Hamilton + Fernando Alonso + Liam Lawson,81,0.19078024691358023,0.07407407407407407,1021
+Lewis Hamilton + Sergio Pérez + George Russell,102,0.19077450980392158,0.0784313725490196,1009
+Carlos Sainz + George Russell + Alexander Albon,59,0.1906915254237288,0.1016949152542373,952
+Fernando Alonso + Nico Hülkenberg + Oliver Bearman,28,0.19061428571428568,0.0,1166
+Valtteri Bottas + Max Verstappen + Pierre Gasly,87,0.1903137931034483,0.40229885057471265,453
+Lewis Hamilton + Fernando Alonso + Lando Norris,110,0.18997181818181816,0.21818181818181817,828
+Lewis Hamilton + Lance Stroll + Oliver Bearman,73,0.18991575342465752,0.0821917808219178,995
+Lewis Hamilton + Pierre Gasly + Gabriel Bortoleto,74,0.18943581081081082,0.21621621621621623,830
+Lewis Hamilton + Valtteri Bottas + Gabriel Bortoleto,67,0.18911641791044775,0.08955223880597014,972
+Lewis Hamilton + Nico Hülkenberg + Pierre Gasly,79,0.18903417721518986,0.20253164556962025,862
+Sergio Pérez + Max Verstappen + Carlos Sainz,91,0.18884890109890112,0.31868131868131866,597
+Lewis Hamilton + Nico Hülkenberg + Valtteri Bottas,72,0.18869791666666666,0.08333333333333333,992
+Fernando Alonso + Max Verstappen + Franco Colapinto,91,0.18832967032967035,0.3626373626373626,514
+Valtteri Bottas + Pierre Gasly + George Russell,51,0.18771372549019608,0.23529411764705882,787
+Lance Stroll + Pierre Gasly + Lando Norris,54,0.1876833333333333,0.5185185185185185,305
+Lance Stroll + Pierre Gasly + Liam Lawson,25,0.187648,0.4,457
+Lewis Hamilton + Max Verstappen + Lance Stroll,142,0.18749964788732393,0.21830985915492956,826
+Sergio Pérez + Lance Stroll + Charles Leclerc,54,0.1874759259259259,0.018518518518518517,1153
+Fernando Alonso + Lance Stroll + Oscar Piastri,45,0.18712222222222222,0.3333333333333333,559
+Fernando Alonso + Pierre Gasly + Charles Leclerc,66,0.1870840909090909,0.16666666666666666,893
+Valtteri Bottas + Lance Stroll + Lando Norris,47,0.18696702127659573,0.3829787234042553,486
+Max Verstappen + Pierre Gasly + Alexander Albon,94,0.1868037234042553,0.3723404255319149,501
+Fernando Alonso + Max Verstappen + Gabriel Bortoleto,92,0.18677010869565216,0.2717391304347826,697
+Lewis Hamilton + Alexander Albon + Franco Colapinto,73,0.18668767123287672,0.1917808219178082,870
+Fernando Alonso + Nico Hülkenberg + Max Verstappen,97,0.186580412371134,0.25773195876288657,729
+Fernando Alonso + Valtteri Bottas + Charles Leclerc,59,0.18644237288135593,0.01694915254237288,1160
+Valtteri Bottas + Max Verstappen + Alexander Albon,87,0.18634597701149425,0.28735632183908044,666
+Valtteri Bottas + Lance Stroll + Liam Lawson,18,0.1857638888888889,0.0,1166
+Sergio Pérez + Carlos Sainz + George Russell,55,0.1854790909090909,0.10909090909090909,942
+Lewis Hamilton + Lance Stroll + George Russell,106,0.1852929245283019,0.07547169811320754,1016
+Lewis Hamilton + Alexander Albon + Gabriel Bortoleto,74,0.18477094594594592,0.08108108108108109,1003
+Fernando Alonso + Carlos Sainz + Lando Norris,63,0.18475,0.3492063492063492,535
+Lewis Hamilton + Nico Hülkenberg + Alexander Albon,79,0.18466455696202533,0.0759493670886076,1014
+Fernando Alonso + George Russell + Franco Colapinto,55,0.18462,0.18181818181818182,881
+Sergio Pérez + Pierre Gasly + Arvid Lindblad,21,0.18432619047619048,0.47619047619047616,346
+Sergio Pérez + Max Verstappen + Pierre Gasly,90,0.18344555555555556,0.3888888888888889,480
+Lewis Hamilton + Fernando Alonso + Max Verstappen,150,0.18302766666666667,0.20666666666666667,856
+Lewis Hamilton + Fernando Alonso + Arvid Lindblad,81,0.1829,0.07407407407407407,1021
+Max Verstappen + Carlos Sainz + Lance Stroll,95,0.1828136842105263,0.30526315789473685,624
+Sergio Pérez + Valtteri Bottas + Max Verstappen,83,0.18268253012048194,0.30120481927710846,633
+Pierre Gasly + George Russell + Alexander Albon,58,0.18233879310344828,0.20689655172413793,854
+Lewis Hamilton + Sergio Pérez + Franco Colapinto,69,0.18230072463768116,0.2028985507246377,860
+Fernando Alonso + Carlos Sainz + Liam Lawson,34,0.1822220588235294,0.11764705882352941,932
+Fernando Alonso + Nico Hülkenberg + George Russell,61,0.1822032786885246,0.03278688524590164,1107
+Fernando Alonso + George Russell + Gabriel Bortoleto,56,0.18212410714285712,0.03571428571428571,1102
+Fernando Alonso + Charles Leclerc + Alexander Albon,66,0.18185378787878786,0.015151515151515152,1164
+Carlos Sainz + Lance Stroll + Arvid Lindblad,26,0.18184807692307692,0.15384615384615385,901
+Lewis Hamilton + Fernando Alonso + Oliver Bearman,81,0.18139567901234568,0.07407407407407407,1021
+Carlos Sainz + Pierre Gasly + Franco Colapinto,26,0.181375,0.8461538461538461,120
+Lance Stroll + Lando Norris + Alexander Albon,54,0.18129074074074075,0.3333333333333333,559
+Valtteri Bottas + George Russell + Alexander Albon,51,0.18094509803921568,0.0392156862745098,1089
+Lewis Hamilton + Nico Hülkenberg + Sergio Pérez,75,0.18052066666666663,0.08,1007
+Lewis Hamilton + Sergio Pérez + Gabriel Bortoleto,70,0.18033714285714286,0.08571428571428572,985
+Sergio Pérez + Valtteri Bottas + Arvid Lindblad,14,0.18024285714285712,0.0,1166
+Sergio Pérez + Max Verstappen + Alexander Albon,90,0.17961,0.2777777777777778,683
+Lewis Hamilton + Fernando Alonso + George Russell,114,0.17956359649122805,0.07017543859649122,1035
+Sergio Pérez + Pierre Gasly + Oliver Bearman,21,0.17852380952380953,0.47619047619047616,346
+Max Verstappen + Lance Stroll + Pierre Gasly,94,0.17757606382978722,0.3723404255319149,501
+Nico Hülkenberg + Carlos Sainz + Pierre Gasly,32,0.1773765625,0.4375,409
+Valtteri Bottas + Carlos Sainz + Franco Colapinto,19,0.17727894736842104,0.631578947368421,218
+Carlos Sainz + Lance Stroll + Oliver Bearman,26,0.17716153846153845,0.15384615384615385,901
+Lewis Hamilton + Carlos Sainz + Pierre Gasly,85,0.17684588235294119,0.23529411764705882,787
+Fernando Alonso + Pierre Gasly + Lando Norris,62,0.17684032258064517,0.45161290322580644,388
+Fernando Alonso + Max Verstappen + Carlos Sainz,103,0.17666504854368928,0.2815533980582524,678
+Fernando Alonso + Sergio Pérez + Charles Leclerc,62,0.17665967741935484,0.016129032258064516,1163
+Sergio Pérez + Pierre Gasly + George Russell,54,0.17641111111111107,0.2222222222222222,819
+Valtteri Bottas + Max Verstappen + Lance Stroll,87,0.17637586206896552,0.28735632183908044,666
+Carlos Sainz + Pierre Gasly + Gabriel Bortoleto,27,0.1763185185185185,0.5185185185185185,305
+Carlos Sainz + Lance Stroll + George Russell,59,0.1759898305084746,0.1016949152542373,952
+Lewis Hamilton + Valtteri Bottas + Carlos Sainz,78,0.17544166666666666,0.1282051282051282,920
+Fernando Alonso + Valtteri Bottas + Lando Norris,55,0.17484818181818182,0.32727272727272727,578
+Lewis Hamilton + Lance Stroll + Franco Colapinto,73,0.1748054794520548,0.1917808219178082,870
+Sergio Pérez + Lance Stroll + Lando Norris,50,0.17480500000000002,0.36,515
+Sergio Pérez + Valtteri Bottas + George Russell,47,0.1740159574468085,0.0425531914893617,1074
+Max Verstappen + Lance Stroll + Alexander Albon,94,0.1739037234042553,0.26595744680851063,715
+Lance Stroll + Alexander Albon + Liam Lawson,25,0.17384000000000002,0.0,1166
+Lewis Hamilton + Nico Hülkenberg + Lance Stroll,79,0.17368481012658227,0.0759493670886076,1014
+Nico Hülkenberg + Valtteri Bottas + Carlos Sainz,25,0.173144,0.16,897
+Lewis Hamilton + Lance Stroll + Gabriel Bortoleto,74,0.17304932432432432,0.08108108108108109,1003
+Lewis Hamilton + Carlos Sainz + Alexander Albon,85,0.17278470588235295,0.11764705882352941,932
+Fernando Alonso + Max Verstappen + Pierre Gasly,102,0.17177794117647058,0.3431372549019608,550
+Sergio Pérez + Valtteri Bottas + Oliver Bearman,14,0.1715392857142857,0.0,1166
+Fernando Alonso + Lando Norris + Alexander Albon,62,0.17127258064516127,0.2903225806451613,658
+Valtteri Bottas + Carlos Sainz + Gabriel Bortoleto,20,0.17065750000000002,0.2,865
+Fernando Alonso + Valtteri Bottas + Max Verstappen,95,0.1702515789473684,0.2631578947368421,721
+Nico Hülkenberg + Lance Stroll + Franco Colapinto,20,0.1702475,0.4,457
+Sergio Pérez + George Russell + Alexander Albon,54,0.17001851851851849,0.037037037037037035,1097
+Sergio Pérez + Max Verstappen + Lance Stroll,90,0.16997222222222222,0.2777777777777778,683
+Lewis Hamilton + Valtteri Bottas + Pierre Gasly,77,0.16895194805194805,0.2077922077922078,851
+Fernando Alonso + Lance Stroll + Charles Leclerc,66,0.16871136363636363,0.015151515151515152,1164
+Fernando Alonso + Max Verstappen + Alexander Albon,102,0.1683936274509804,0.24509803921568626,767
+Lewis Hamilton + Sergio Pérez + Carlos Sainz,81,0.16836111111111113,0.12345679012345678,928
+Carlos Sainz + Alexander Albon + Franco Colapinto,26,0.16809807692307693,0.46153846153846156,365
+Sergio Pérez + Alexander Albon + Arvid Lindblad,21,0.16788809523809523,0.0,1166
+Lewis Hamilton + Fernando Alonso + Franco Colapinto,81,0.16777777777777775,0.1728395061728395,890
+Lance Stroll + Pierre Gasly + George Russell,58,0.16738362068965515,0.20689655172413793,854
+Fernando Alonso + Carlos Sainz + George Russell,67,0.16735223880597014,0.08955223880597014,972
+Fernando Alonso + Pierre Gasly + Liam Lawson,33,0.1672848484848485,0.30303030303030304,628
+Lewis Hamilton + Fernando Alonso + Nico Hülkenberg,87,0.16724482758620687,0.06896551724137931,1037
+Lewis Hamilton + Pierre Gasly + Alexander Albon,84,0.16680416666666664,0.19047619047619047,874
+Nico Hülkenberg + Carlos Sainz + Alexander Albon,32,0.1665890625,0.125,922
+Lewis Hamilton + Fernando Alonso + Gabriel Bortoleto,82,0.16627865853658536,0.07317073170731707,1027
+Lance Stroll + Franco Colapinto + Gabriel Bortoleto,15,0.16596666666666668,0.5333333333333333,295
+Fernando Alonso + Sergio Pérez + Lando Norris,58,0.1649905172413793,0.3103448275862069,613
+Fernando Alonso + Sergio Pérez + Max Verstappen,98,0.16455816326530612,0.25510204081632654,739
+Lewis Hamilton + Valtteri Bottas + Alexander Albon,77,0.16446883116883118,0.07792207792207792,1010
+Nico Hülkenberg + Lance Stroll + Gabriel Bortoleto,21,0.16427619047619046,0.0,1166
+Valtteri Bottas + Lance Stroll + George Russell,51,0.1639372549019608,0.0392156862745098,1089
+Carlos Sainz + Alexander Albon + Gabriel Bortoleto,27,0.1635333333333333,0.14814814814814814,909
+Fernando Alonso + Carlos Sainz + Arvid Lindblad,34,0.16344852941176471,0.11764705882352941,932
+Lewis Hamilton + Carlos Sainz + Lance Stroll,85,0.16258,0.11764705882352941,932
+Lance Stroll + Pierre Gasly + Arvid Lindblad,25,0.162116,0.4,457
+Sergio Pérez + Alexander Albon + Oliver Bearman,21,0.16208571428571428,0.0,1166
+Lewis Hamilton + Sergio Pérez + Pierre Gasly,80,0.16202624999999998,0.2,865
+Lance Stroll + George Russell + Alexander Albon,58,0.16143189655172413,0.034482758620689655,1103
+Fernando Alonso + Valtteri Bottas + Liam Lawson,26,0.16049807692307694,0.0,1166
+Fernando Alonso + Max Verstappen + Lance Stroll,102,0.15988970588235296,0.24509803921568626,767
+Fernando Alonso + Carlos Sainz + Oliver Bearman,34,0.15986470588235294,0.11764705882352941,932
+Fernando Alonso + Pierre Gasly + George Russell,66,0.15965833333333335,0.18181818181818182,881
+Lewis Hamilton + Sergio Pérez + Valtteri Bottas,73,0.15910479452054796,0.0821917808219178,995
+Lewis Hamilton + Sergio Pérez + Alexander Albon,80,0.15771125000000003,0.075,1018
+Lewis Hamilton + Fernando Alonso + Carlos Sainz,93,0.15751075268817202,0.10752688172043011,944
+Fernando Alonso + Lance Stroll + Lando Norris,62,0.15728225806451612,0.2903225806451613,658
+Lance Stroll + Pierre Gasly + Oliver Bearman,25,0.15724200000000002,0.4,457
+Sergio Pérez + Lance Stroll + Liam Lawson,21,0.1569785714285714,0.0,1166
+Fernando Alonso + Alexander Albon + Liam Lawson,33,0.15682424242424242,0.0,1166
+Lewis Hamilton + Lance Stroll + Pierre Gasly,84,0.15647797619047618,0.19047619047619047,874
+Fernando Alonso + Valtteri Bottas + George Russell,59,0.15576271186440677,0.03389830508474576,1105
+Fernando Alonso + George Russell + Alexander Albon,66,0.1544280303030303,0.030303030303030304,1109
+Sergio Pérez + Lance Stroll + George Russell,54,0.15395555555555557,0.037037037037037035,1097
+Lewis Hamilton + Valtteri Bottas + Lance Stroll,77,0.15320389610389612,0.07792207792207792,1010
+Nico Hülkenberg + Sergio Pérez + Carlos Sainz,28,0.15290714285714285,0.14285714285714285,911
+Lewis Hamilton + Lance Stroll + Alexander Albon,84,0.1523684523809524,0.07142857142857142,1029
+Nico Hülkenberg + Valtteri Bottas + Pierre Gasly,24,0.15222708333333332,0.4166666666666667,438
+Lewis Hamilton + Fernando Alonso + Pierre Gasly,92,0.1518842391304348,0.17391304347826086,887
+Fernando Alonso + Nico Hülkenberg + Franco Colapinto,28,0.15121964285714284,0.2857142857142857,670
+Sergio Pérez + Carlos Sainz + Franco Colapinto,22,0.1509590909090909,0.5454545454545454,283
+Valtteri Bottas + Lance Stroll + Arvid Lindblad,18,0.15030277777777779,0.0,1166
+Nico Hülkenberg + Pierre Gasly + Alexander Albon,31,0.15018387096774194,0.3225806451612903,588
+Valtteri Bottas + Pierre Gasly + Franco Colapinto,18,0.14961944444444444,1.0,78
+Lewis Hamilton + Fernando Alonso + Valtteri Bottas,85,0.14854,0.07058823529411765,1032
+Lance Stroll + Alexander Albon + Arvid Lindblad,25,0.148308,0.0,1166
+Lewis Hamilton + Fernando Alonso + Alexander Albon,92,0.1481320652173913,0.06521739130434782,1042
+Fernando Alonso + Pierre Gasly + Arvid Lindblad,33,0.14794242424242424,0.30303030303030304,628
+Pierre Gasly + Alexander Albon + Franco Colapinto,25,0.14781600000000003,0.72,177
+Fernando Alonso + Nico Hülkenberg + Gabriel Bortoleto,29,0.14755172413793102,0.0,1166
+Fernando Alonso + Sergio Pérez + George Russell,62,0.14746451612903225,0.03225806451612903,1108
+Lewis Hamilton + Sergio Pérez + Lance Stroll,80,0.14686875,0.075,1018
+Sergio Pérez + Carlos Sainz + Gabriel Bortoleto,23,0.14634565217391304,0.17391304347826086,887
+Fernando Alonso + Franco Colapinto + Gabriel Bortoleto,23,0.1442913043478261,0.34782608695652173,536
+Fernando Alonso + Pierre Gasly + Oliver Bearman,33,0.14425,0.30303030303030304,628
+Valtteri Bottas + Pierre Gasly + Gabriel Bortoleto,19,0.14410526315789474,0.5263157894736842,297
+Pierre Gasly + Alexander Albon + Gabriel Bortoleto,26,0.14385576923076923,0.38461538461538464,482
+Valtteri Bottas + Lance Stroll + Oliver Bearman,18,0.14353333333333332,0.0,1166
+Lance Stroll + Alexander Albon + Oliver Bearman,25,0.143434,0.0,1166
+Lewis Hamilton + Fernando Alonso + Sergio Pérez,88,0.14293977272727273,0.06818181818181818,1039
+Fernando Alonso + Sergio Pérez + Liam Lawson,29,0.14226724137931032,0.0,1166
+Fernando Alonso + Lance Stroll + George Russell,66,0.14128560606060606,0.030303030303030304,1109
+Nico Hülkenberg + Carlos Sainz + Lance Stroll,32,0.1394828125,0.125,922
+Lewis Hamilton + Fernando Alonso + Lance Stroll,92,0.1387038043478261,0.06521739130434782,1042
+Nico Hülkenberg + Valtteri Bottas + Alexander Albon,24,0.13784375,0.0,1166
+Fernando Alonso + Alexander Albon + Arvid Lindblad,33,0.13748181818181818,0.0,1166
+Fernando Alonso + Valtteri Bottas + Arvid Lindblad,26,0.13594807692307692,0.0,1166
+Carlos Sainz + Lance Stroll + Franco Colapinto,26,0.13473653846153846,0.46153846153846156,365
+Fernando Alonso + Alexander Albon + Oliver Bearman,33,0.13378939393939396,0.0,1166
+Nico Hülkenberg + Sergio Pérez + Pierre Gasly,27,0.13356481481481483,0.37037037037037035,503
+Fernando Alonso + Nico Hülkenberg + Carlos Sainz,40,0.13231625,0.1,954
+Carlos Sainz + Lance Stroll + Gabriel Bortoleto,27,0.13140740740740742,0.14814814814814814,909
+Fernando Alonso + Valtteri Bottas + Oliver Bearman,26,0.13126153846153849,0.0,1166
+Fernando Alonso + Lance Stroll + Liam Lawson,33,0.13053939393939393,0.0,1166
+Valtteri Bottas + Alexander Albon + Franco Colapinto,18,0.13044166666666668,0.4444444444444444,391
+Carlos Sainz + Pierre Gasly + Alexander Albon,37,0.1284837837837838,0.3783783783783784,494
+Fernando Alonso + Carlos Sainz + Franco Colapinto,34,0.12742205882352942,0.35294117647058826,523
+Sergio Pérez + Lance Stroll + Arvid Lindblad,21,0.12658333333333333,0.0,1166
+Sergio Pérez + Pierre Gasly + Franco Colapinto,21,0.12599761904761902,0.8571428571428571,117
+Valtteri Bottas + Alexander Albon + Gabriel Bortoleto,19,0.12593684210526318,0.0,1166
+Fernando Alonso + Carlos Sainz + Gabriel Bortoleto,35,0.12506285714285714,0.11428571428571428,939
+Valtteri Bottas + Carlos Sainz + Pierre Gasly,30,0.125055,0.4666666666666667,362
+Sergio Pérez + Pierre Gasly + Gabriel Bortoleto,22,0.1223090909090909,0.45454545454545453,380
+Nico Hülkenberg + Lance Stroll + Pierre Gasly,31,0.12220322580645161,0.3225806451612903,588
+Sergio Pérez + Lance Stroll + Oliver Bearman,21,0.12078095238095239,0.0,1166
+Nico Hülkenberg + Sergio Pérez + Alexander Albon,27,0.12077962962962963,0.0,1166
+Fernando Alonso + Sergio Pérez + Arvid Lindblad,29,0.12025689655172414,0.0,1166
+Fernando Alonso + Nico Hülkenberg + Pierre Gasly,39,0.11839743589743588,0.2564102564102564,734
+Fernando Alonso + Sergio Pérez + Oliver Bearman,29,0.11605517241379312,0.0,1166
+Valtteri Bottas + Carlos Sainz + Alexander Albon,30,0.11354833333333333,0.13333333333333333,915
+Lance Stroll + Pierre Gasly + Franco Colapinto,25,0.11311999999999998,0.72,177
+Nico Hülkenberg + Sergio Pérez + Valtteri Bottas,20,0.11294000000000001,0.0,1166
+Sergio Pérez + Carlos Sainz + Pierre Gasly,33,0.1122560606060606,0.42424242424242425,421
+Fernando Alonso + Lance Stroll + Arvid Lindblad,33,0.1111969696969697,0.0,1166
+Nico Hülkenberg + Lance Stroll + Alexander Albon,31,0.11106774193548385,0.0,1166
+Fernando Alonso + Pierre Gasly + Franco Colapinto,33,0.11082424242424242,0.5454545454545454,283
+Lance Stroll + Pierre Gasly + Gabriel Bortoleto,26,0.11049423076923076,0.38461538461538464,482
+Sergio Pérez + Alexander Albon + Franco Colapinto,21,0.1095595238095238,0.38095238095238093,491
+Fernando Alonso + Nico Hülkenberg + Alexander Albon,39,0.10954615384615383,0.0,1166
+Fernando Alonso + Pierre Gasly + Gabriel Bortoleto,34,0.10888382352941176,0.29411764705882354,647
+Fernando Alonso + Lance Stroll + Oliver Bearman,33,0.10750454545454545,0.0,1166
+Sergio Pérez + Alexander Albon + Gabriel Bortoleto,22,0.1066181818181818,0.0,1166
+Carlos Sainz + Lance Stroll + Pierre Gasly,37,0.10504054054054054,0.3783783783783784,494
+Fernando Alonso + Carlos Sainz + Pierre Gasly,45,0.10479333333333334,0.3111111111111111,612
+Fernando Alonso + Nico Hülkenberg + Valtteri Bottas,32,0.1021890625,0.0,1166
+Sergio Pérez + Carlos Sainz + Alexander Albon,33,0.10179545454545454,0.12121212121212122,930
+Nico Hülkenberg + Valtteri Bottas + Lance Stroll,24,0.10170208333333333,0.0,1166
+Fernando Alonso + Alexander Albon + Franco Colapinto,33,0.10036363636363636,0.24242424242424243,776
+Lance Stroll + Alexander Albon + Franco Colapinto,25,0.09931200000000001,0.32,595
+Fernando Alonso + Alexander Albon + Gabriel Bortoleto,34,0.09873088235294118,0.0,1166
+Lance Stroll + Alexander Albon + Gabriel Bortoleto,26,0.0972173076923077,0.0,1166
+Fernando Alonso + Carlos Sainz + Alexander Albon,45,0.09712222222222222,0.08888888888888889,975
+Carlos Sainz + Lance Stroll + Alexander Albon,37,0.09571081081081081,0.10810810810810811,943
+Valtteri Bottas + Pierre Gasly + Alexander Albon,29,0.09418275862068966,0.3448275862068966,546
+Sergio Pérez + Valtteri Bottas + Franco Colapinto,14,0.09274999999999999,0.5714285714285714,253
+Fernando Alonso + Nico Hülkenberg + Sergio Pérez,35,0.09208142857142858,0.0,1166
+Sergio Pérez + Valtteri Bottas + Carlos Sainz,26,0.09065384615384614,0.15384615384615385,901
+Sergio Pérez + Valtteri Bottas + Gabriel Bortoleto,15,0.08955666666666666,0.0,1166
+Fernando Alonso + Valtteri Bottas + Franco Colapinto,26,0.08883653846153847,0.3076923076923077,616
+Nico Hülkenberg + Sergio Pérez + Lance Stroll,27,0.08865370370370369,0.0,1166
+Fernando Alonso + Valtteri Bottas + Carlos Sainz,38,0.08863815789473684,0.10526315789473684,945
+Fernando Alonso + Nico Hülkenberg + Lance Stroll,39,0.08730512820512822,0.0,1166
+Fernando Alonso + Valtteri Bottas + Gabriel Bortoleto,27,0.0872074074074074,0.0,1166
+Valtteri Bottas + Carlos Sainz + Lance Stroll,30,0.084635,0.13333333333333333,915
+Fernando Alonso + Pierre Gasly + Alexander Albon,44,0.08398522727272728,0.22727272727272727,805
+Sergio Pérez + Pierre Gasly + Alexander Albon,32,0.083878125,0.3125,607
+Valtteri Bottas + Lance Stroll + Franco Colapinto,18,0.08225277777777779,0.4444444444444444,391
+Fernando Alonso + Sergio Pérez + Carlos Sainz,41,0.08100121951219512,0.0975609756097561,955
+Valtteri Bottas + Lance Stroll + Gabriel Bortoleto,19,0.08028421052631579,0.0,1166
+Lance Stroll + Pierre Gasly + Alexander Albon,36,0.07961527777777777,0.2777777777777778,683
+Fernando Alonso + Sergio Pérez + Franco Colapinto,29,0.07801896551724137,0.27586206896551724,690
+Fernando Alonso + Carlos Sainz + Lance Stroll,45,0.07784666666666668,0.08888888888888889,975
+Fernando Alonso + Sergio Pérez + Gabriel Bortoleto,30,0.07691333333333332,0.0,1166
+Sergio Pérez + Carlos Sainz + Lance Stroll,33,0.07551060606060606,0.12121212121212122,930
+Fernando Alonso + Lance Stroll + Franco Colapinto,33,0.07407878787878787,0.24242424242424243,776
+Fernando Alonso + Lance Stroll + Gabriel Bortoleto,34,0.07321911764705882,0.0,1166
+Fernando Alonso + Valtteri Bottas + Pierre Gasly,37,0.07278648648648649,0.2702702702702703,704
+Sergio Pérez + Lance Stroll + Franco Colapinto,21,0.0682547619047619,0.38095238095238093,491
+Sergio Pérez + Valtteri Bottas + Pierre Gasly,25,0.067274,0.4,457
+Sergio Pérez + Lance Stroll + Gabriel Bortoleto,22,0.06719090909090909,0.0,1166
+Fernando Alonso + Sergio Pérez + Pierre Gasly,40,0.0661475,0.25,745
+Valtteri Bottas + Lance Stroll + Pierre Gasly,29,0.06427241379310346,0.3448275862068966,546
+Fernando Alonso + Lance Stroll + Pierre Gasly,44,0.0642715909090909,0.22727272727272727,805
+Fernando Alonso + Valtteri Bottas + Alexander Albon,37,0.06345675675675676,0.0,1166
+Fernando Alonso + Sergio Pérez + Alexander Albon,40,0.05751749999999999,0.0,1166
+Sergio Pérez + Lance Stroll + Pierre Gasly,32,0.056771875,0.3125,607
+Fernando Alonso + Lance Stroll + Alexander Albon,44,0.056426136363636366,0.0,1166
+Sergio Pérez + Valtteri Bottas + Alexander Albon,25,0.05346600000000001,0.0,1166
+Valtteri Bottas + Lance Stroll + Alexander Albon,29,0.052368965517241385,0.0,1166
+Sergio Pérez + Lance Stroll + Alexander Albon,32,0.045984375,0.0,1166
+Fernando Alonso + Valtteri Bottas + Lance Stroll,37,0.04001351351351352,0.0,1166
+Fernando Alonso + Sergio Pérez + Valtteri Bottas,33,0.0393469696969697,0.0,1166
+Fernando Alonso + Sergio Pérez + Lance Stroll,40,0.0358325,0.0,1166
+Sergio Pérez + Valtteri Bottas + Lance Stroll,25,0.018770000000000002,0.0,1166

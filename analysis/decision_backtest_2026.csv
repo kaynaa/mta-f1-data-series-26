@@ -1,0 +1,161 @@
+model,raceId,realised_ratio,oracle,lineup
+M0 Naive EWMA,1169,6.0,7.0,Lawson + Bearman + Antonelli
+M1 Bell 2016 multilevel,1169,3.3333333333333335,7.0,Lawson + Bearman + Lindblad
+M2 Elo multiplayer,1169,3.3333333333333335,7.0,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1169,3.3333333333333335,7.0,Lawson + Bearman + Lindblad
+M4 PL truncated top-10,1169,3.3333333333333335,7.0,Lawson + Bearman + Lindblad
+M5 vK&B driver+constructor ROL,1169,3.3333333333333335,7.0,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1169,7.0,7.0,Bearman + Antonelli + Lindblad
+M7 Ensemble,1169,7.0,7.0,Bearman + Antonelli + Lindblad
+M0 Naive EWMA,1170,8.75,10.25,Bearman + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1170,8.75,10.25,Bearman + Antonelli + Lindblad
+M2 Elo multiplayer,1170,5.333333333333333,10.25,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1170,5.333333333333333,10.25,Lawson + Bearman + Lindblad
+M4 PL truncated top-10,1170,5.333333333333333,10.25,Lawson + Bearman + Lindblad
+M5 vK&B driver+constructor ROL,1170,5.333333333333333,10.25,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1170,8.75,10.25,Bearman + Antonelli + Lindblad
+M7 Ensemble,1170,8.75,10.25,Bearman + Antonelli + Lindblad
+M0 Naive EWMA,1171,6.75,6.75,Lawson + Bearman + Antonelli
+M1 Bell 2016 multilevel,1171,6.25,6.75,Bearman + Antonelli + Lindblad
+M2 Elo multiplayer,1171,0.6666666666666666,6.75,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1171,0.6666666666666666,6.75,Lawson + Bearman + Lindblad
+M4 PL truncated top-10,1171,6.25,6.75,Bearman + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1171,0.6666666666666666,6.75,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1171,6.25,6.75,Bearman + Antonelli + Lindblad
+M7 Ensemble,1171,6.25,6.75,Bearman + Antonelli + Lindblad
+M0 Naive EWMA,1172,6.25,7.75,Lawson + Bearman + Antonelli
+M1 Bell 2016 multilevel,1172,6.25,7.75,Lawson + Bearman + Antonelli
+M2 Elo multiplayer,1172,0.0,7.75,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1172,0.0,7.75,Lawson + Bearman + Lindblad
+M4 PL truncated top-10,1172,6.25,7.75,Lawson + Bearman + Antonelli
+M5 vK&B driver+constructor ROL,1172,0.0,7.75,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1172,6.25,7.75,Lawson + Antonelli + Lindblad
+M7 Ensemble,1172,6.25,7.75,Bearman + Antonelli + Lindblad
+M0 Naive EWMA,1173,8.0,9.75,Lawson + Bearman + Antonelli
+M1 Bell 2016 multilevel,1173,8.5,9.75,Bearman + Colapinto + Antonelli
+M2 Elo multiplayer,1173,2.3333333333333335,9.75,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1173,6.5,9.75,Bearman + Antonelli + Lindblad
+M4 PL truncated top-10,1173,8.0,9.75,Lawson + Bearman + Antonelli
+M5 vK&B driver+constructor ROL,1173,2.3333333333333335,9.75,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1173,8.5,9.75,Bearman + Colapinto + Antonelli
+M7 Ensemble,1173,6.5,9.75,Bearman + Antonelli + Lindblad
+M0 Naive EWMA,1174,8.75,10.75,Lawson + Colapinto + Antonelli
+M1 Bell 2016 multilevel,1174,8.75,10.75,Lawson + Colapinto + Antonelli
+M2 Elo multiplayer,1174,8.75,10.75,Lawson + Bearman + Antonelli
+M3 PL time-weighted,1174,8.75,10.75,Lawson + Bearman + Antonelli
+M4 PL truncated top-10,1174,8.75,10.75,Lawson + Bearman + Antonelli
+M5 vK&B driver+constructor ROL,1174,8.75,10.75,Lawson + Bearman + Antonelli
+M6 LightGBM + MC (ours),1174,8.75,10.75,Lawson + Colapinto + Antonelli
+M7 Ensemble,1174,8.75,10.75,Lawson + Colapinto + Antonelli
+M0 Naive EWMA,1175,1.5,2.3333333333333335,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1175,1.25,2.3333333333333335,Lawson + Colapinto + Antonelli
+M2 Elo multiplayer,1175,1.0,2.3333333333333335,Lawson + Bearman + Antonelli
+M3 PL time-weighted,1175,1.0,2.3333333333333335,Lawson + Bearman + Antonelli
+M4 PL truncated top-10,1175,1.0,2.3333333333333335,Lawson + Bearman + Antonelli
+M5 vK&B driver+constructor ROL,1175,2.0,2.3333333333333335,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1175,1.25,2.3333333333333335,Lawson + Colapinto + Antonelli
+M7 Ensemble,1175,1.5,2.3333333333333335,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1176,4.5,4.5,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1176,4.25,4.5,Lawson + Colapinto + Antonelli
+M2 Elo multiplayer,1176,1.0,4.5,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1176,1.0,4.5,Lawson + Colapinto + Lindblad
+M4 PL truncated top-10,1176,4.5,4.5,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1176,1.0,4.5,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1176,4.25,4.5,Lawson + Colapinto + Antonelli
+M7 Ensemble,1176,4.5,4.5,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1177,3.5,5.333333333333333,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1177,2.5,5.333333333333333,Lawson + Colapinto + Antonelli
+M2 Elo multiplayer,1177,2.0,5.333333333333333,Lawson + Bearman + Antonelli
+M3 PL time-weighted,1177,3.5,5.333333333333333,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1177,3.5,5.333333333333333,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1177,4.666666666666667,5.333333333333333,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1177,3.5,5.333333333333333,Lawson + Antonelli + Lindblad
+M7 Ensemble,1177,3.5,5.333333333333333,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1178,6.75,7.0,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1178,6.75,7.0,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1178,0.6666666666666666,7.0,Lawson + Bearman + Lindblad
+M3 PL time-weighted,1178,1.0,7.0,Lawson + Colapinto + Lindblad
+M4 PL truncated top-10,1178,6.75,7.0,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1178,0.6666666666666666,7.0,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1178,6.75,7.0,Lawson + Antonelli + Lindblad
+M7 Ensemble,1178,6.75,7.0,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1179,1.6666666666666667,5.0,Lawson + Colapinto + Lindblad
+M4 PL truncated top-10,1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1179,1.6666666666666667,5.0,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M7 Ensemble,1179,5.0,5.0,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1180,2.0,6.0,Lawson + Colapinto + Lindblad
+M4 PL truncated top-10,1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1180,2.0,6.0,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M7 Ensemble,1180,6.0,6.0,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1181,2.0,7.75,Lawson + Colapinto + Lindblad
+M4 PL truncated top-10,1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1181,1.3333333333333333,7.75,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M7 Ensemble,1181,7.25,7.75,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1182,3.3333333333333335,9.75,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M7 Ensemble,1182,8.75,9.75,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1183,2.0,4.5,Lawson + Colapinto + Lindblad
+M6 LightGBM + MC (ours),1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M7 Ensemble,1183,4.0,4.5,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1184,2.3333333333333335,6.25,Lawson + Colapinto + Lindblad
+M6 LightGBM + MC (ours),1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M7 Ensemble,1184,6.25,6.25,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1185,2.0,5.25,Lawson + Bearman + Lindblad
+M6 LightGBM + MC (ours),1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M7 Ensemble,1185,5.25,5.25,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M6 LightGBM + MC (ours),1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M7 Ensemble,1186,6.75,6.75,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M6 LightGBM + MC (ours),1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M7 Ensemble,1187,5.25,5.25,Lawson + Antonelli + Lindblad
+M0 Naive EWMA,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M1 Bell 2016 multilevel,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M2 Elo multiplayer,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M3 PL time-weighted,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M4 PL truncated top-10,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M5 vK&B driver+constructor ROL,1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M6 LightGBM + MC (ours),1188,4.0,4.0,Lawson + Antonelli + Lindblad
+M7 Ensemble,1188,4.0,4.0,Lawson + Antonelli + Lindblad
