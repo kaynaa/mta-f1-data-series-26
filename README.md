@@ -4,14 +4,18 @@
 
 The case: pick exactly three drivers for the 2026 Las Vegas Grand Prix to get the most points per dollar spent.
 
-$$\text{ratio} = \frac{\text{pts}_1 + \text{pts}_2 + \text{pts}_3}{\text{price}_1 + \text{price}_2 + \text{price}_3}\quad(\text{points per \$1M})$$
+$$
+\text{ratio} = \frac{\text{pts}_1 + \text{pts}_2 + \text{pts}_3}{\text{price}_1 + \text{price}_2 + \text{price}_3}
+$$
+
+Prices are in millions of dollars, so the ratio is points per \$1M.
 
 ## Result
 
-| | Lineup | Cost | Ratio |
-|---|---|---|---|
-| Forecast | Antonelli + Lawson + Lindblad | $4M | 4.85 expected (#1 of 1,330 lineups) |
-| Actual race | Antonelli P4 (12 pts), Lawson P14, Lindblad DNF | $4M | **3.00, 5th of 1,330 lineups (top 1%)** |
+|             | Lineup                                          | Cost | Ratio                                         |
+| ----------- | ----------------------------------------------- | ---- | --------------------------------------------- |
+| Forecast    | Antonelli + Lawson + Lindblad                   | \$4M | 4.85 expected (#1 of 1,330 lineups)           |
+| Actual race | Antonelli P4 (12 pts), Lawson P14, Lindblad DNF | \$4M | **3.00, 5th of 1,330 lineups (top 1%)** |
 
 ## Approach
 
@@ -31,17 +35,17 @@ presentation/               Final slide deck (HTML + PDF)
 website/                    "Lineup Lab": interactive lineup calculator + demo video
 ```
 
-| Script | What it does |
-|---|---|
-| `analysis/explore.py` | First look at the data and the 2026 races |
-| `analysis/eda.py` | Data quality checks, exploratory analysis, figures 01–05 |
-| `analysis/model.py` | Feature engineering, LightGBM, backtest, Monte Carlo, lineup optimiser |
-| `analysis/compare_models.py` | Benchmark models M0–M7, figure 06 |
-| `analysis/statespace_model.py` | State-space / Kalman filter model (M8) |
-| `analysis/risk_aware.py`, `analysis/stress_test.py` | Risk-adjusted lineups and stress tests |
-| `analysis/post_race.py` | Compares the forecast with the actual race |
-| `analysis/build_report_simple.py` | Builds the methodology PDF |
-| `analysis/export_web_data.py`, `website/build_site.py` | Export model output and build the Lineup Lab page |
+| Script                                                     | What it does                                                           |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `analysis/explore.py`                                    | First look at the data and the 2026 races                              |
+| `analysis/eda.py`                                        | Data quality checks, exploratory analysis, figures 01–05              |
+| `analysis/model.py`                                      | Feature engineering, LightGBM, backtest, Monte Carlo, lineup optimiser |
+| `analysis/compare_models.py`                             | Benchmark models M0–M7, figure 06                                     |
+| `analysis/statespace_model.py`                           | State-space / Kalman filter model (M8)                                 |
+| `analysis/risk_aware.py`, `analysis/stress_test.py`    | Risk-adjusted lineups and stress tests                                 |
+| `analysis/post_race.py`                                  | Compares the forecast with the actual race                             |
+| `analysis/build_report_simple.py`                        | Builds the methodology PDF                                             |
+| `analysis/export_web_data.py`, `website/build_site.py` | Export model output and build the Lineup Lab page                      |
 
 ## Reproduce
 
@@ -69,5 +73,4 @@ Open [`website/Las_Vegas_Lineup_Lab.html`](website/Las_Vegas_Lineup_Lab.html) in
 
 ## Further reading
 
-- Methodology report: [`analysis/MTA_Driver_Selection_Methodology.pdf`](analysis/MTA_Driver_Selection_Methodology.pdf)
 - Final presentation: [`presentation/Team_okay_Final_Presentation.pdf`](presentation/Team_okay_Final_Presentation.pdf)
