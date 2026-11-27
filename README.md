@@ -1,6 +1,6 @@
 # F1 Las Vegas GP Lineup Optimiser: MTA Data Series 2026
 
-**1st place, MTA Data Series 2026 F1 Case Competition (University of Toronto).** Solo entry by Kayna Mufidah (team "okay").
+**1st place, MTA Data Series 2026 F1 Case Competition.**
 
 The case: pick exactly three drivers for the 2026 Las Vegas Grand Prix to get the most points per dollar spent.
 
